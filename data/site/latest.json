@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 10:33:42",
+  "generated_at": "2026-11-30 15:16:14",
   "latest_trade_date": "2026-11-30",
   "summary": [
     {
@@ -30,39 +30,6 @@
   "limit_up_details_by_date": {
     "2026-11-26": [
       {
-        "code": "002651",
-        "name": "利君股份",
-        "reason": "航空装备",
-        "concepts": [],
-        "amount": 97311376.0,
-        "turnover_rate": 1.98,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 3
-      },
-      {
-        "code": "002872",
-        "name": "天圣制药",
-        "reason": "化学制药",
-        "concepts": [],
-        "amount": 26888002.0,
-        "turnover_rate": 1.6,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 3
-      },
-      {
-        "code": "002197",
-        "name": "证通电子",
-        "reason": "计算机设",
-        "concepts": [],
-        "amount": 570391040.0,
-        "turnover_rate": 15.48,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:42:18",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002713",
         "name": "东易日盛",
         "reason": "装修装饰",
@@ -85,6 +52,28 @@
         "consecutive_boards": 1
       },
       {
+        "code": "002197",
+        "name": "证通电子",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 570391040.0,
+        "turnover_rate": 15.48,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:42:18",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002651",
+        "name": "利君股份",
+        "reason": "航空装备",
+        "concepts": [],
+        "amount": 97311376.0,
+        "turnover_rate": 1.98,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 3
+      },
+      {
         "code": "600185",
         "name": "珠免集团",
         "reason": "旅游零售",
@@ -94,6 +83,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002872",
+        "name": "天圣制药",
+        "reason": "化学制药",
+        "concepts": [],
+        "amount": 26888002.0,
+        "turnover_rate": 1.6,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 3
       },
       {
         "code": "002565",
@@ -758,6 +758,17 @@
         "consecutive_boards": 2
       },
       {
+        "code": "002197",
+        "name": "证通电子",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 96739264.0,
+        "turnover_rate": 2.33,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 3
+      },
+      {
         "code": "002344",
         "name": "海宁皮城",
         "reason": "一般零售",
@@ -767,6 +778,28 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002930",
+        "name": "宏川智慧",
+        "reason": "物流",
+        "concepts": [],
+        "amount": 14513015.0,
+        "turnover_rate": 0.5,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603051",
+        "name": "鹿山新材",
+        "reason": "化学制品",
+        "concepts": [],
+        "amount": 115856759.0,
+        "turnover_rate": 2.99,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
       },
       {
         "code": "600825",
@@ -780,15 +813,15 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603386",
-        "name": "骏亚科技",
-        "reason": "元件",
+        "code": "603213",
+        "name": "镇洋发展",
+        "reason": "化学原料",
         "concepts": [],
-        "amount": 584042480.0,
-        "turnover_rate": 11.31,
-        "first_limit_up_time": "09:25:02",
-        "last_limit_up_time": "09:44:29",
-        "consecutive_boards": 2
+        "amount": 128894446.0,
+        "turnover_rate": 2.08,
+        "first_limit_up_time": "09:25:01",
+        "last_limit_up_time": "09:40:10",
+        "consecutive_boards": 1
       },
       {
         "code": "600567",
@@ -799,6 +832,17 @@
         "turnover_rate": 6.82,
         "first_limit_up_time": "09:25:02",
         "last_limit_up_time": "09:44:14",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "603386",
+        "name": "骏亚科技",
+        "reason": "元件",
+        "concepts": [],
+        "amount": 584042480.0,
+        "turnover_rate": 11.31,
+        "first_limit_up_time": "09:25:02",
+        "last_limit_up_time": "09:44:29",
         "consecutive_boards": 2
       },
       {
@@ -945,6 +989,72 @@
         "consecutive_boards": 1
       },
       {
+        "code": "301259",
+        "name": "艾布鲁",
+        "reason": "环境治理",
+        "concepts": [],
+        "amount": 115630156.0,
+        "turnover_rate": 5.65,
+        "first_limit_up_time": "09:32:30",
+        "last_limit_up_time": "09:32:30",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "000818",
+        "name": "航锦科技",
+        "reason": "化学原料",
+        "concepts": [],
+        "amount": 296928272.0,
+        "turnover_rate": 4.89,
+        "first_limit_up_time": "09:33:09",
+        "last_limit_up_time": "13:57:36",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "reason": "通信服务",
+        "concepts": [],
+        "amount": 184051688.0,
+        "turnover_rate": 5.97,
+        "first_limit_up_time": "09:33:10",
+        "last_limit_up_time": "14:31:31",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "300047",
+        "name": "天源迪科",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 364397936.0,
+        "turnover_rate": 7.37,
+        "first_limit_up_time": "09:33:39",
+        "last_limit_up_time": "09:56:39",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "301178",
+        "name": "天亿马",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 253552798.0,
+        "turnover_rate": 10.69,
+        "first_limit_up_time": "09:33:39",
+        "last_limit_up_time": "09:53:51",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002261",
+        "name": "拓维信息",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 2087952960.0,
+        "turnover_rate": 8.0,
+        "first_limit_up_time": "09:33:45",
+        "last_limit_up_time": "09:56:51",
+        "consecutive_boards": 2
+      },
+      {
         "code": "600520",
         "name": "三佳科技",
         "reason": "半导体",
@@ -1000,6 +1110,138 @@
         "consecutive_boards": 1
       },
       {
+        "code": "000409",
+        "name": "云鼎科技",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 88259632.0,
+        "turnover_rate": 1.87,
+        "first_limit_up_time": "09:39:03",
+        "last_limit_up_time": "09:39:03",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "000859",
+        "name": "国风新材",
+        "reason": "塑料",
+        "concepts": [],
+        "amount": 491925616.0,
+        "turnover_rate": 7.19,
+        "first_limit_up_time": "09:39:15",
+        "last_limit_up_time": "10:17:45",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002480",
+        "name": "新筑股份",
+        "reason": "电力",
+        "concepts": [],
+        "amount": 144007750.0,
+        "turnover_rate": 3.55,
+        "first_limit_up_time": "09:41:57",
+        "last_limit_up_time": "10:45:24",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 439623040.0,
+        "turnover_rate": 8.22,
+        "first_limit_up_time": "09:43:36",
+        "last_limit_up_time": "09:43:36",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 1058464272.0,
+        "turnover_rate": 18.04,
+        "first_limit_up_time": "09:46:18",
+        "last_limit_up_time": "09:46:57",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002144",
+        "name": "宏达高科",
+        "reason": "纺织制造",
+        "concepts": [],
+        "amount": 371016432.0,
+        "turnover_rate": 26.09,
+        "first_limit_up_time": "09:51:42",
+        "last_limit_up_time": "10:28:51",
+        "consecutive_boards": 3
+      },
+      {
+        "code": "002403",
+        "name": "爱仕达",
+        "reason": "小家电",
+        "concepts": [],
+        "amount": 193491066.0,
+        "turnover_rate": 6.75,
+        "first_limit_up_time": "09:54:27",
+        "last_limit_up_time": "09:54:27",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 2197367360.0,
+        "turnover_rate": 16.53,
+        "first_limit_up_time": "09:55:24",
+        "last_limit_up_time": "10:38:12",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002190",
+        "name": "成飞集成",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 451763984.0,
+        "turnover_rate": 6.02,
+        "first_limit_up_time": "09:55:54",
+        "last_limit_up_time": "11:16:33",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002855",
+        "name": "捷荣技术",
+        "reason": "消费电子",
+        "concepts": [],
+        "amount": 95999636.0,
+        "turnover_rate": 4.05,
+        "first_limit_up_time": "09:59:30",
+        "last_limit_up_time": "09:59:30",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "000700",
+        "name": "模塑科技",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 1208907008.0,
+        "turnover_rate": 9.15,
+        "first_limit_up_time": "09:59:36",
+        "last_limit_up_time": "11:18:42",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603421",
+        "name": "鼎信通讯",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 97425127.0,
+        "turnover_rate": 3.06,
+        "first_limit_up_time": "09:59:46",
+        "last_limit_up_time": "09:59:46",
+        "consecutive_boards": 1
+      },
+      {
         "code": "002122",
         "name": "汇洲智能",
         "reason": "通用设备",
@@ -1033,6 +1275,28 @@
         "consecutive_boards": 1
       },
       {
+        "code": "000034",
+        "name": "神州数码",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 920368160.0,
+        "turnover_rate": 5.18,
+        "first_limit_up_time": "10:01:24",
+        "last_limit_up_time": "10:06:24",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603496",
+        "name": "恒为科技",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 239509179.0,
+        "turnover_rate": 4.05,
+        "first_limit_up_time": "10:03:38",
+        "last_limit_up_time": "10:03:38",
+        "consecutive_boards": 1
+      },
+      {
         "code": "002164",
         "name": "宁波东力",
         "reason": "通用设备",
@@ -1063,6 +1327,369 @@
         "turnover_rate": 6.95,
         "first_limit_up_time": "10:07:15",
         "last_limit_up_time": "13:00:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "300939",
+        "name": "秋田微",
+        "reason": "光学光电",
+        "concepts": [],
+        "amount": 255278030.0,
+        "turnover_rate": 3.79,
+        "first_limit_up_time": "10:07:36",
+        "last_limit_up_time": "10:07:36",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 140384919.0,
+        "turnover_rate": 2.13,
+        "first_limit_up_time": "10:09:03",
+        "last_limit_up_time": "10:09:03",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "605178",
+        "name": "时空科技",
+        "reason": "专业工程",
+        "concepts": [],
+        "amount": 155232347.0,
+        "turnover_rate": 3.33,
+        "first_limit_up_time": "10:09:10",
+        "last_limit_up_time": "10:09:10",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "300925",
+        "name": "法本信息",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 387704032.0,
+        "turnover_rate": 8.67,
+        "first_limit_up_time": "10:11:09",
+        "last_limit_up_time": "10:18:03",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002657",
+        "name": "中科金财",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 334828848.0,
+        "turnover_rate": 7.81,
+        "first_limit_up_time": "10:11:21",
+        "last_limit_up_time": "13:58:12",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "600410",
+        "name": "华胜天成",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 5555948544.0,
+        "turnover_rate": 24.92,
+        "first_limit_up_time": "10:11:30",
+        "last_limit_up_time": "10:11:30",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "600619",
+        "name": "海立股份",
+        "reason": "家电零部",
+        "concepts": [],
+        "amount": 737016576.0,
+        "turnover_rate": 6.66,
+        "first_limit_up_time": "10:16:57",
+        "last_limit_up_time": "10:16:57",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603722",
+        "name": "阿科力",
+        "reason": "化学制品",
+        "concepts": [],
+        "amount": 87329396.0,
+        "turnover_rate": 3.98,
+        "first_limit_up_time": "10:26:59",
+        "last_limit_up_time": "10:26:59",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603009",
+        "name": "北特科技",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 363554800.0,
+        "turnover_rate": 2.41,
+        "first_limit_up_time": "10:27:15",
+        "last_limit_up_time": "10:27:15",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603306",
+        "name": "华懋科技",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 391616032.0,
+        "turnover_rate": 3.09,
+        "first_limit_up_time": "10:28:22",
+        "last_limit_up_time": "10:28:22",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002272",
+        "name": "川润股份",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 399995808.0,
+        "turnover_rate": 9.14,
+        "first_limit_up_time": "10:30:24",
+        "last_limit_up_time": "10:30:24",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002897",
+        "name": "意华股份",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 471208976.0,
+        "turnover_rate": 6.03,
+        "first_limit_up_time": "10:30:33",
+        "last_limit_up_time": "10:30:33",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002785",
+        "name": "万里石",
+        "reason": "装修建材",
+        "concepts": [],
+        "amount": 105838489.0,
+        "turnover_rate": 2.06,
+        "first_limit_up_time": "10:30:51",
+        "last_limit_up_time": "10:30:51",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688195",
+        "name": "腾景科技",
+        "reason": "光学光电",
+        "concepts": [],
+        "amount": 1106965872.0,
+        "turnover_rate": 6.36,
+        "first_limit_up_time": "10:30:54",
+        "last_limit_up_time": "10:33:42",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603061",
+        "name": "金海通",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 498842720.0,
+        "turnover_rate": 3.13,
+        "first_limit_up_time": "10:31:18",
+        "last_limit_up_time": "10:31:18",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "301316",
+        "name": "慧博云通",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 1538248896.0,
+        "turnover_rate": 10.67,
+        "first_limit_up_time": "10:31:30",
+        "last_limit_up_time": "11:02:09",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "600162",
+        "name": "香江控股",
+        "reason": "房地产开",
+        "concepts": [],
+        "amount": 357590176.0,
+        "turnover_rate": 3.36,
+        "first_limit_up_time": "10:32:12",
+        "last_limit_up_time": "10:40:18",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688535",
+        "name": "华海诚科",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 958256080.0,
+        "turnover_rate": 9.05,
+        "first_limit_up_time": "10:35:49",
+        "last_limit_up_time": "11:01:49",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "003007",
+        "name": "直真科技",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 193945146.0,
+        "turnover_rate": 6.91,
+        "first_limit_up_time": "10:35:51",
+        "last_limit_up_time": "10:35:51",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603912",
+        "name": "佳力图",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 114071728.0,
+        "turnover_rate": 3.5,
+        "first_limit_up_time": "10:36:16",
+        "last_limit_up_time": "10:36:16",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "301107",
+        "name": "瑜欣电子",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 184293808.0,
+        "turnover_rate": 11.15,
+        "first_limit_up_time": "10:36:24",
+        "last_limit_up_time": "10:36:24",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688485",
+        "name": "九州一轨",
+        "reason": "轨交设备",
+        "concepts": [],
+        "amount": 467497520.0,
+        "turnover_rate": 4.69,
+        "first_limit_up_time": "10:38:27",
+        "last_limit_up_time": "10:44:33",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002670",
+        "name": "国盛证券",
+        "reason": "证券Ⅱ",
+        "concepts": [],
+        "amount": 464951712.0,
+        "turnover_rate": 3.03,
+        "first_limit_up_time": "10:40:09",
+        "last_limit_up_time": "13:00:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603138",
+        "name": "海量数据",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 229544668.0,
+        "turnover_rate": 6.25,
+        "first_limit_up_time": "10:41:19",
+        "last_limit_up_time": "11:09:52",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002119",
+        "name": "康强电子",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 762017456.0,
+        "turnover_rate": 11.57,
+        "first_limit_up_time": "10:42:51",
+        "last_limit_up_time": "11:00:45",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002077",
+        "name": "大港股份",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 1622541600.0,
+        "turnover_rate": 20.69,
+        "first_limit_up_time": "10:43:36",
+        "last_limit_up_time": "14:02:39",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002436",
+        "name": "兴森科技",
+        "reason": "元件",
+        "concepts": [],
+        "amount": 2976272304.0,
+        "turnover_rate": 7.64,
+        "first_limit_up_time": "10:51:42",
+        "last_limit_up_time": "11:06:18",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688652",
+        "name": "京仪装备",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 743901664.0,
+        "turnover_rate": 6.75,
+        "first_limit_up_time": "10:52:02",
+        "last_limit_up_time": "11:10:05",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603680",
+        "name": "今创集团",
+        "reason": "轨交设备",
+        "concepts": [],
+        "amount": 164067126.0,
+        "turnover_rate": 2.07,
+        "first_limit_up_time": "10:52:12",
+        "last_limit_up_time": "11:02:18",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603090",
+        "name": "宏盛股份",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 90253492.0,
+        "turnover_rate": 3.71,
+        "first_limit_up_time": "10:52:42",
+        "last_limit_up_time": "10:52:42",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "reason": "燃气Ⅱ",
+        "concepts": [],
+        "amount": 78545736.0,
+        "turnover_rate": 3.39,
+        "first_limit_up_time": "10:55:18",
+        "last_limit_up_time": "11:10:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "600536",
+        "name": "中国软件",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 614930160.0,
+        "turnover_rate": 2.67,
+        "first_limit_up_time": "11:01:09",
+        "last_limit_up_time": "11:01:09",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002757",
+        "name": "南兴股份",
+        "reason": "专用设备",
+        "concepts": [],
+        "amount": 269255056.0,
+        "turnover_rate": 6.59,
+        "first_limit_up_time": "11:02:12",
+        "last_limit_up_time": "11:12:54",
         "consecutive_boards": 1
       },
       {
@@ -1253,23 +1880,23 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603236",
-        "name": "移远通信",
-        "reason": "通信设备",
-        "concepts": [],
-        "amount": 1612157376.0,
-        "turnover_rate": 4.82,
-        "first_limit_up_time": "13:00:01",
-        "last_limit_up_time": "13:00:01",
-        "consecutive_boards": 1
-      },
-      {
         "code": "603186",
         "name": "华正新材",
         "reason": "元件",
         "concepts": [],
         "amount": 1812215888.0,
         "turnover_rate": 9.67,
+        "first_limit_up_time": "13:00:01",
+        "last_limit_up_time": "13:00:01",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603236",
+        "name": "移远通信",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 1612157376.0,
+        "turnover_rate": 4.82,
         "first_limit_up_time": "13:00:01",
         "last_limit_up_time": "13:00:01",
         "consecutive_boards": 1
@@ -1339,6 +1966,17 @@
         "first_limit_up_time": "13:00:24",
         "last_limit_up_time": "13:00:24",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002713",
+        "name": "东易日盛",
+        "reason": "装修装饰",
+        "concepts": [],
+        "amount": 344095248.0,
+        "turnover_rate": 8.21,
+        "first_limit_up_time": "13:00:24",
+        "last_limit_up_time": "13:03:27",
+        "consecutive_boards": 2
       },
       {
         "code": "301236",
@@ -1561,17 +2199,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603800",
-        "name": "洪田股份",
-        "reason": "专用设备",
-        "concepts": [],
-        "amount": 137946188.0,
-        "turnover_rate": 2.24,
-        "first_limit_up_time": "13:02:57",
-        "last_limit_up_time": "13:02:57",
-        "consecutive_boards": 1
-      },
-      {
         "code": "003043",
         "name": "华亚智能",
         "reason": "半导体",
@@ -1580,6 +2207,17 @@
         "turnover_rate": 4.7,
         "first_limit_up_time": "13:02:57",
         "last_limit_up_time": "13:17:57",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603800",
+        "name": "洪田股份",
+        "reason": "专用设备",
+        "concepts": [],
+        "amount": 137946188.0,
+        "turnover_rate": 2.24,
+        "first_limit_up_time": "13:02:57",
+        "last_limit_up_time": "13:02:57",
         "consecutive_boards": 1
       },
       {
@@ -1605,17 +2243,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002081",
-        "name": "金 螳 螂",
-        "reason": "装修装饰",
-        "concepts": [],
-        "amount": 2209259760.0,
-        "turnover_rate": 18.17,
-        "first_limit_up_time": "13:03:06",
-        "last_limit_up_time": "13:20:57",
-        "consecutive_boards": 2
-      },
-      {
         "code": "000555",
         "name": "神州信息",
         "reason": "IT服务Ⅱ",
@@ -1625,6 +2252,17 @@
         "first_limit_up_time": "13:03:06",
         "last_limit_up_time": "13:40:06",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002081",
+        "name": "金 螳 螂",
+        "reason": "装修装饰",
+        "concepts": [],
+        "amount": 2209259760.0,
+        "turnover_rate": 18.17,
+        "first_limit_up_time": "13:03:06",
+        "last_limit_up_time": "13:20:57",
+        "consecutive_boards": 2
       },
       {
         "code": "688361",
@@ -1682,17 +2320,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "600850",
-        "name": "电科数字",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 221998779.0,
-        "turnover_rate": 2.3,
-        "first_limit_up_time": "13:04:15",
-        "last_limit_up_time": "14:15:30",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002409",
         "name": "雅克科技",
         "reason": "半导体",
@@ -1701,6 +2328,17 @@
         "turnover_rate": 5.25,
         "first_limit_up_time": "13:04:15",
         "last_limit_up_time": "13:05:09",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "600850",
+        "name": "电科数字",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 221998779.0,
+        "turnover_rate": 2.3,
+        "first_limit_up_time": "13:04:15",
+        "last_limit_up_time": "14:15:30",
         "consecutive_boards": 1
       },
       {
@@ -1726,6 +2364,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "002281",
+        "name": "光迅科技",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 3107676032.0,
+        "turnover_rate": 4.72,
+        "first_limit_up_time": "13:04:27",
+        "last_limit_up_time": "13:15:09",
+        "consecutive_boards": 1
+      },
+      {
         "code": "300604",
         "name": "长川科技",
         "reason": "半导体",
@@ -1737,17 +2386,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "600584",
-        "name": "长电科技",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 6018114816.0,
-        "turnover_rate": 6.51,
-        "first_limit_up_time": "13:04:27",
-        "last_limit_up_time": "13:21:21",
-        "consecutive_boards": 1
-      },
-      {
         "code": "688147",
         "name": "微导纳米",
         "reason": "半导体",
@@ -1759,14 +2397,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "688147",
-        "name": "微导纳米",
-        "reason": "半导体",
+        "code": "601519",
+        "name": "大智慧",
+        "reason": "软件开发",
         "concepts": [],
-        "amount": 744520160.0,
-        "turnover_rate": 3.25,
-        "first_limit_up_time": "13:04:28",
-        "last_limit_up_time": "13:19:49",
+        "amount": 533861616.0,
+        "turnover_rate": 3.65,
+        "first_limit_up_time": "13:05:02",
+        "last_limit_up_time": "13:44:05",
         "consecutive_boards": 1
       },
       {
@@ -1836,17 +2474,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002787",
-        "name": "华源控股",
-        "reason": "包装印刷",
-        "concepts": [],
-        "amount": 198807049.0,
-        "turnover_rate": 5.25,
-        "first_limit_up_time": "13:06:21",
-        "last_limit_up_time": "13:36:33",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002396",
         "name": "星网锐捷",
         "reason": "通信设备",
@@ -1855,6 +2482,17 @@
         "turnover_rate": 8.9,
         "first_limit_up_time": "13:06:21",
         "last_limit_up_time": "13:23:18",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002787",
+        "name": "华源控股",
+        "reason": "包装印刷",
+        "concepts": [],
+        "amount": 198807049.0,
+        "turnover_rate": 5.25,
+        "first_limit_up_time": "13:06:21",
+        "last_limit_up_time": "13:36:33",
         "consecutive_boards": 1
       },
       {
@@ -1957,17 +2595,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603950",
-        "name": "长源东谷",
-        "reason": "汽车零部",
-        "concepts": [],
-        "amount": 162131917.0,
-        "turnover_rate": 1.89,
-        "first_limit_up_time": "13:07:15",
-        "last_limit_up_time": "13:07:15",
-        "consecutive_boards": 1
-      },
-      {
         "code": "001339",
         "name": "智微智能",
         "reason": "计算机设",
@@ -1976,6 +2603,17 @@
         "turnover_rate": 9.31,
         "first_limit_up_time": "13:07:15",
         "last_limit_up_time": "14:11:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603950",
+        "name": "长源东谷",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 162131917.0,
+        "turnover_rate": 1.89,
+        "first_limit_up_time": "13:07:15",
+        "last_limit_up_time": "13:07:15",
         "consecutive_boards": 1
       },
       {
@@ -2045,17 +2683,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603083",
-        "name": "剑桥科技",
-        "reason": "通信设备",
-        "concepts": [],
-        "amount": 3720132960.0,
-        "turnover_rate": 13.29,
-        "first_limit_up_time": "13:09:54",
-        "last_limit_up_time": "13:25:27",
-        "consecutive_boards": 1
-      },
-      {
         "code": "000988",
         "name": "华工科技",
         "reason": "自动化设",
@@ -2064,6 +2691,17 @@
         "turnover_rate": 5.85,
         "first_limit_up_time": "13:09:54",
         "last_limit_up_time": "13:24:51",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603083",
+        "name": "剑桥科技",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 3720132960.0,
+        "turnover_rate": 13.29,
+        "first_limit_up_time": "13:09:54",
+        "last_limit_up_time": "13:25:27",
         "consecutive_boards": 1
       },
       {
@@ -2089,6 +2727,28 @@
         "consecutive_boards": 1
       },
       {
+        "code": "002290",
+        "name": "禾盛新材",
+        "reason": "家电零部",
+        "concepts": [],
+        "amount": 316228464.0,
+        "turnover_rate": 3.78,
+        "first_limit_up_time": "13:10:03",
+        "last_limit_up_time": "13:59:12",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002943",
+        "name": "宇晶股份",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 446856320.0,
+        "turnover_rate": 10.78,
+        "first_limit_up_time": "13:10:03",
+        "last_limit_up_time": "14:24:30",
+        "consecutive_boards": 1
+      },
+      {
         "code": "603960",
         "name": "克来机电",
         "reason": "汽车零部",
@@ -2100,113 +2760,234 @@
         "consecutive_boards": 6
       },
       {
-        "code": "300473",
-        "name": "德尔股份",
-        "reason": "汽车零部",
+        "code": "603955",
+        "name": "灵动股份",
+        "reason": "基础建设",
         "concepts": [],
-        "amount": 746361328.0,
-        "turnover_rate": 10.15,
-        "first_limit_up_time": "13:26:15",
-        "last_limit_up_time": "13:40:15",
+        "amount": 216533630.0,
+        "turnover_rate": 5.85,
+        "first_limit_up_time": "13:10:10",
+        "last_limit_up_time": "13:27:25",
         "consecutive_boards": 1
       },
       {
-        "code": "603005",
-        "name": "晶方科技",
+        "code": "002152",
+        "name": "广电运通",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 362594288.0,
+        "turnover_rate": 1.77,
+        "first_limit_up_time": "13:10:12",
+        "last_limit_up_time": "14:37:18",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688172",
+        "name": "燕东微",
         "reason": "半导体",
         "concepts": [],
-        "amount": 797054368.0,
-        "turnover_rate": 6.09,
-        "first_limit_up_time": "13:26:18",
-        "last_limit_up_time": "14:10:33",
+        "amount": 1230924288.0,
+        "turnover_rate": 2.89,
+        "first_limit_up_time": "13:10:15",
+        "last_limit_up_time": "13:21:45",
         "consecutive_boards": 1
       },
       {
-        "code": "001326",
-        "name": "联域股份",
+        "code": "603927",
+        "name": "中科软",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 257566680.0,
+        "turnover_rate": 2.47,
+        "first_limit_up_time": "13:10:57",
+        "last_limit_up_time": "14:32:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603626",
+        "name": "科森科技",
+        "reason": "消费电子",
+        "concepts": [],
+        "amount": 1391386272.0,
+        "turnover_rate": 10.13,
+        "first_limit_up_time": "13:12:37",
+        "last_limit_up_time": "13:56:19",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "301392",
+        "name": "汇成真空",
+        "reason": "专用设备",
+        "concepts": [],
+        "amount": 571460784.0,
+        "turnover_rate": 12.48,
+        "first_limit_up_time": "13:14:48",
+        "last_limit_up_time": "13:14:48",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "300508",
+        "name": "维宏股份",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 476577168.0,
+        "turnover_rate": 13.85,
+        "first_limit_up_time": "13:15:39",
+        "last_limit_up_time": "13:56:27",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002889",
+        "name": "东方嘉盛",
+        "reason": "物流",
+        "concepts": [],
+        "amount": 366497152.0,
+        "turnover_rate": 11.61,
+        "first_limit_up_time": "13:17:00",
+        "last_limit_up_time": "14:47:12",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002723",
+        "name": "小崧股份",
         "reason": "照明设备",
         "concepts": [],
-        "amount": 83193729.0,
-        "turnover_rate": 5.46,
-        "first_limit_up_time": "13:26:24",
-        "last_limit_up_time": "13:29:48",
+        "amount": 60644216.0,
+        "turnover_rate": 3.58,
+        "first_limit_up_time": "13:18:45",
+        "last_limit_up_time": "13:18:45",
         "consecutive_boards": 1
       },
       {
-        "code": "001326",
-        "name": "联域股份",
-        "reason": "照明设备",
+        "code": "600839",
+        "name": "四川长虹",
+        "reason": "黑色家电",
         "concepts": [],
-        "amount": 83193729.0,
-        "turnover_rate": 5.46,
-        "first_limit_up_time": "13:26:24",
-        "last_limit_up_time": "13:29:48",
+        "amount": 2806554400.0,
+        "turnover_rate": 9.51,
+        "first_limit_up_time": "13:21:24",
+        "last_limit_up_time": "13:27:18",
         "consecutive_boards": 1
       },
       {
-        "code": "600353",
-        "name": "旭光电子",
-        "reason": "其他电子",
+        "code": "301717",
+        "name": "超纯应材",
+        "reason": "半导体",
         "concepts": [],
-        "amount": 657346032.0,
-        "turnover_rate": 5.02,
-        "first_limit_up_time": "13:26:34",
-        "last_limit_up_time": "13:39:55",
+        "amount": 678633216.0,
+        "turnover_rate": 16.2,
+        "first_limit_up_time": "13:22:06",
+        "last_limit_up_time": "13:22:06",
         "consecutive_boards": 1
       },
       {
-        "code": "600353",
-        "name": "旭光电子",
-        "reason": "其他电子",
+        "code": "603956",
+        "name": "威派格",
+        "reason": "专用设备",
         "concepts": [],
-        "amount": 657346032.0,
-        "turnover_rate": 5.02,
-        "first_limit_up_time": "13:26:34",
-        "last_limit_up_time": "13:39:55",
+        "amount": 230234626.0,
+        "turnover_rate": 6.44,
+        "first_limit_up_time": "13:22:53",
+        "last_limit_up_time": "13:22:53",
         "consecutive_boards": 1
       },
       {
-        "code": "600353",
-        "name": "旭光电子",
-        "reason": "其他电子",
+        "code": "603400",
+        "name": "华之杰",
+        "reason": "通用设备",
         "concepts": [],
-        "amount": 657346032.0,
-        "turnover_rate": 5.02,
-        "first_limit_up_time": "13:26:34",
-        "last_limit_up_time": "13:39:55",
+        "amount": 64892975.0,
+        "turnover_rate": 6.1,
+        "first_limit_up_time": "13:23:46",
+        "last_limit_up_time": "13:23:46",
         "consecutive_boards": 1
       },
       {
-        "code": "688552",
-        "name": "航天南湖",
-        "reason": "军工电子",
+        "code": "603739",
+        "name": "蔚蓝生物",
+        "reason": "化学制品",
         "concepts": [],
-        "amount": 323548800.0,
-        "turnover_rate": 3.55,
-        "first_limit_up_time": "13:26:37",
-        "last_limit_up_time": "13:38:04",
+        "amount": 118179761.0,
+        "turnover_rate": 4.17,
+        "first_limit_up_time": "13:24:27",
+        "last_limit_up_time": "13:38:21",
         "consecutive_boards": 1
       },
       {
-        "code": "688552",
-        "name": "航天南湖",
-        "reason": "军工电子",
+        "code": "002825",
+        "name": "纳尔股份",
+        "reason": "塑料",
         "concepts": [],
-        "amount": 323548800.0,
-        "turnover_rate": 3.55,
-        "first_limit_up_time": "13:26:37",
-        "last_limit_up_time": "13:38:04",
+        "amount": 85385679.0,
+        "turnover_rate": 3.77,
+        "first_limit_up_time": "13:24:36",
+        "last_limit_up_time": "14:19:33",
         "consecutive_boards": 1
       },
       {
-        "code": "688552",
-        "name": "航天南湖",
-        "reason": "军工电子",
+        "code": "300820",
+        "name": "英杰电气",
+        "reason": "其他电源",
         "concepts": [],
-        "amount": 323548800.0,
-        "turnover_rate": 3.55,
-        "first_limit_up_time": "13:26:37",
-        "last_limit_up_time": "13:38:04",
+        "amount": 420395472.0,
+        "turnover_rate": 8.3,
+        "first_limit_up_time": "13:25:09",
+        "last_limit_up_time": "13:53:27",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688785",
+        "name": "恒运昌",
+        "reason": "其他电源",
+        "concepts": [],
+        "amount": 210243765.0,
+        "turnover_rate": 7.69,
+        "first_limit_up_time": "13:25:09",
+        "last_limit_up_time": "13:40:30",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688797",
+        "name": "臻宝科技",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 680322928.0,
+        "turnover_rate": 14.58,
+        "first_limit_up_time": "13:25:11",
+        "last_limit_up_time": "13:40:20",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603655",
+        "name": "朗博科技",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 32717794.0,
+        "turnover_rate": 1.54,
+        "first_limit_up_time": "13:25:20",
+        "last_limit_up_time": "13:25:20",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688143",
+        "name": "长盈通",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 1555093568.0,
+        "turnover_rate": 12.51,
+        "first_limit_up_time": "13:25:44",
+        "last_limit_up_time": "15:00:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "688347",
+        "name": "华虹宏力",
+        "reason": "半导体",
+        "concepts": [],
+        "amount": 7907088384.0,
+        "turnover_rate": 9.9,
+        "first_limit_up_time": "13:25:56",
+        "last_limit_up_time": "13:33:50",
         "consecutive_boards": 1
       },
       {
@@ -2218,28 +2999,6 @@
         "turnover_rate": 12.23,
         "first_limit_up_time": "13:26:39",
         "last_limit_up_time": "14:22:36",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "301209",
-        "name": "联合化学",
-        "reason": "化学制品",
-        "concepts": [],
-        "amount": 743351584.0,
-        "turnover_rate": 12.23,
-        "first_limit_up_time": "13:26:39",
-        "last_limit_up_time": "14:22:36",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "301172",
-        "name": "君逸数码",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 181945220.0,
-        "turnover_rate": 8.08,
-        "first_limit_up_time": "13:26:51",
-        "last_limit_up_time": "14:18:03",
         "consecutive_boards": 1
       },
       {
@@ -2276,17 +3035,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "001306",
-        "name": "夏厦精密",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 52215378.0,
-        "turnover_rate": 1.73,
-        "first_limit_up_time": "13:27:09",
-        "last_limit_up_time": "13:27:09",
-        "consecutive_boards": 1
-      },
-      {
         "code": "603171",
         "name": "税友股份",
         "reason": "IT服务Ⅱ",
@@ -2295,72 +3043,6 @@
         "turnover_rate": 1.92,
         "first_limit_up_time": "13:27:10",
         "last_limit_up_time": "13:27:10",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603171",
-        "name": "税友股份",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 276981600.0,
-        "turnover_rate": 1.92,
-        "first_limit_up_time": "13:27:10",
-        "last_limit_up_time": "13:27:10",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688596",
-        "name": "正帆科技",
-        "reason": "专用设备",
-        "concepts": [],
-        "amount": 1135983792.0,
-        "turnover_rate": 6.96,
-        "first_limit_up_time": "13:27:13",
-        "last_limit_up_time": "13:39:49",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688596",
-        "name": "正帆科技",
-        "reason": "专用设备",
-        "concepts": [],
-        "amount": 1135983792.0,
-        "turnover_rate": 6.96,
-        "first_limit_up_time": "13:27:13",
-        "last_limit_up_time": "13:39:49",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002463",
-        "name": "沪电股份",
-        "reason": "半导",
-        "concepts": [],
-        "amount": 154165276.0,
-        "turnover_rate": 6.43,
-        "first_limit_up_time": "13:27:17",
-        "last_limit_up_time": "14:45:11",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603316",
-        "name": "诚邦股份",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 154165276.0,
-        "turnover_rate": 6.43,
-        "first_limit_up_time": "13:27:17",
-        "last_limit_up_time": "14:45:11",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "300666",
-        "name": "江丰电子",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 2880590272.0,
-        "turnover_rate": 6.76,
-        "first_limit_up_time": "13:27:21",
-        "last_limit_up_time": "13:27:21",
         "consecutive_boards": 1
       },
       {
@@ -2368,285 +3050,10 @@
         "name": "大族激光",
         "reason": "自动化设",
         "concepts": [],
-        "amount": 2380251072.0,
-        "turnover_rate": 5.46,
-        "first_limit_up_time": "13:27:27",
-        "last_limit_up_time": "13:33:27",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "601133",
-        "name": "柏诚股份",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 547499024.0,
-        "turnover_rate": 9.01,
-        "first_limit_up_time": "13:27:31",
-        "last_limit_up_time": "14:56:31",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603175",
-        "name": "超颖电子",
-        "reason": "元件",
-        "concepts": [],
-        "amount": 547499024.0,
-        "turnover_rate": 9.01,
-        "first_limit_up_time": "13:27:31",
-        "last_limit_up_time": "14:56:31",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603175",
-        "name": "超颖电子",
-        "reason": "元件",
-        "concepts": [],
-        "amount": 547499024.0,
-        "turnover_rate": 9.01,
-        "first_limit_up_time": "13:27:31",
-        "last_limit_up_time": "14:56:31",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "601133",
-        "name": "柏诚股份",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 257544941.0,
-        "turnover_rate": 3.06,
-        "first_limit_up_time": "13:27:34",
-        "last_limit_up_time": "13:39:25",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "601133",
-        "name": "柏诚股份",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 257544941.0,
-        "turnover_rate": 3.06,
-        "first_limit_up_time": "13:27:34",
-        "last_limit_up_time": "13:39:25",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002253",
-        "name": "川大智胜",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 93443714.0,
-        "turnover_rate": 6.56,
-        "first_limit_up_time": "13:27:42",
-        "last_limit_up_time": "14:29:24",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002253",
-        "name": "川大智胜",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 93443714.0,
-        "turnover_rate": 6.56,
-        "first_limit_up_time": "13:27:42",
-        "last_limit_up_time": "14:29:24",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002253",
-        "name": "川大智胜",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 93443714.0,
-        "turnover_rate": 6.56,
-        "first_limit_up_time": "13:27:42",
-        "last_limit_up_time": "14:29:24",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688372",
-        "name": "伟测科技",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 2104863968.0,
-        "turnover_rate": 13.47,
-        "first_limit_up_time": "13:27:43",
-        "last_limit_up_time": "13:57:07",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688372",
-        "name": "伟测科技",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 2104863968.0,
-        "turnover_rate": 13.47,
-        "first_limit_up_time": "13:27:43",
-        "last_limit_up_time": "13:57:07",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603407",
-        "name": "长裕集团",
-        "reason": "化学原料",
-        "concepts": [],
-        "amount": 117187371.0,
-        "turnover_rate": 8.88,
-        "first_limit_up_time": "13:27:49",
-        "last_limit_up_time": "14:21:55",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603407",
-        "name": "长裕集团",
-        "reason": "化学原料",
-        "concepts": [],
-        "amount": 117187371.0,
-        "turnover_rate": 8.88,
-        "first_limit_up_time": "13:27:49",
-        "last_limit_up_time": "14:21:55",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603690",
-        "name": "至纯科技",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 383527712.0,
-        "turnover_rate": 5.82,
-        "first_limit_up_time": "13:27:59",
-        "last_limit_up_time": "13:53:56",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603690",
-        "name": "至纯科技",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 383527712.0,
-        "turnover_rate": 5.82,
-        "first_limit_up_time": "13:27:59",
-        "last_limit_up_time": "13:53:56",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002492",
-        "name": "恒基达鑫",
-        "reason": "物流",
-        "concepts": [],
-        "amount": 64102999.0,
-        "turnover_rate": 3.69,
-        "first_limit_up_time": "13:28:09",
-        "last_limit_up_time": "14:46:54",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002492",
-        "name": "恒基达鑫",
-        "reason": "物流",
-        "concepts": [],
-        "amount": 64102999.0,
-        "turnover_rate": 3.69,
-        "first_limit_up_time": "13:28:09",
-        "last_limit_up_time": "14:46:54",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "600330",
-        "name": "天通股份",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 1027485536.0,
-        "turnover_rate": 5.98,
-        "first_limit_up_time": "13:28:10",
-        "last_limit_up_time": "13:34:13",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "600330",
-        "name": "天通股份",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 1027485536.0,
-        "turnover_rate": 5.98,
-        "first_limit_up_time": "13:28:10",
-        "last_limit_up_time": "13:34:13",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "000029",
-        "name": "深深房Ａ",
-        "reason": "房地产开",
-        "concepts": [],
-        "amount": 170523755.0,
-        "turnover_rate": 1.22,
-        "first_limit_up_time": "13:28:15",
-        "last_limit_up_time": "14:51:57",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "000029",
-        "name": "深深房Ａ",
-        "reason": "房地产开",
-        "concepts": [],
-        "amount": 170523755.0,
-        "turnover_rate": 1.22,
-        "first_limit_up_time": "13:28:15",
-        "last_limit_up_time": "14:51:57",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002913",
-        "name": "奥士康",
-        "reason": "元件",
-        "concepts": [],
-        "amount": 1210027856.0,
-        "turnover_rate": 6.07,
-        "first_limit_up_time": "13:28:15",
-        "last_limit_up_time": "14:34:12",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002913",
-        "name": "奥士康",
-        "reason": "元件",
-        "concepts": [],
-        "amount": 1210027856.0,
-        "turnover_rate": 6.07,
-        "first_limit_up_time": "13:28:15",
-        "last_limit_up_time": "14:34:12",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603375",
-        "name": "盛景微",
-        "reason": "半导体",
-        "concepts": [],
         "amount": 118316594.0,
         "turnover_rate": 4.92,
         "first_limit_up_time": "13:28:19",
         "last_limit_up_time": "14:22:19",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603375",
-        "name": "盛景微",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 118316594.0,
-        "turnover_rate": 4.92,
-        "first_limit_up_time": "13:28:19",
-        "last_limit_up_time": "14:22:19",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002819",
-        "name": "东方中科",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 105487195.0,
-        "turnover_rate": 2.65,
-        "first_limit_up_time": "13:28:27",
-        "last_limit_up_time": "14:50:39",
         "consecutive_boards": 1
       },
       {
@@ -2669,28 +3076,6 @@
         "turnover_rate": 4.33,
         "first_limit_up_time": "13:28:33",
         "last_limit_up_time": "13:28:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "605111",
-        "name": "新洁能",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 601070848.0,
-        "turnover_rate": 4.33,
-        "first_limit_up_time": "13:28:33",
-        "last_limit_up_time": "13:28:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002979",
-        "name": "雷赛智能",
-        "reason": "自动化设",
-        "concepts": [],
-        "amount": 679973728.0,
-        "turnover_rate": 6.77,
-        "first_limit_up_time": "13:28:36",
-        "last_limit_up_time": "14:20:30",
         "consecutive_boards": 1
       },
       {
@@ -2760,17 +3145,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002046",
-        "name": "国机精工",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 558095888.0,
-        "turnover_rate": 3.62,
-        "first_limit_up_time": "13:29:15",
-        "last_limit_up_time": "13:45:12",
-        "consecutive_boards": 1
-      },
-      {
         "code": "603124",
         "name": "江南新材",
         "reason": "金属新材",
@@ -2804,15 +3178,26 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603127",
-        "name": "昭衍新药",
-        "reason": "医疗服务",
+        "code": "603203",
+        "name": "快克智能",
+        "reason": "自动化设",
         "concepts": [],
-        "amount": 1251730096.0,
-        "turnover_rate": 5.6,
-        "first_limit_up_time": "13:29:42",
-        "last_limit_up_time": "13:39:03",
-        "consecutive_boards": 1
+        "amount": 674388656.0,
+        "turnover_rate": 6.38,
+        "first_limit_up_time": "13:29:51",
+        "last_limit_up_time": "13:29:51",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "603203",
+        "name": "快克智能",
+        "reason": "自动化设",
+        "concepts": [],
+        "amount": 674388656.0,
+        "turnover_rate": 6.38,
+        "first_limit_up_time": "13:29:51",
+        "last_limit_up_time": "13:29:51",
+        "consecutive_boards": 2
       },
       {
         "code": "300598",
@@ -2826,17 +3211,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "300598",
-        "name": "诚迈科技",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 477648800.0,
-        "turnover_rate": 8.25,
-        "first_limit_up_time": "13:30:03",
-        "last_limit_up_time": "13:34:06",
-        "consecutive_boards": 1
-      },
-      {
         "code": "300192",
         "name": "科德教育",
         "reason": "教育",
@@ -2845,72 +3219,6 @@
         "turnover_rate": 7.2,
         "first_limit_up_time": "13:30:06",
         "last_limit_up_time": "14:04:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "300192",
-        "name": "科德教育",
-        "reason": "教育",
-        "concepts": [],
-        "amount": 565442320.0,
-        "turnover_rate": 7.2,
-        "first_limit_up_time": "13:30:06",
-        "last_limit_up_time": "14:04:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "300192",
-        "name": "科德教育",
-        "reason": "教育",
-        "concepts": [],
-        "amount": 565442320.0,
-        "turnover_rate": 7.2,
-        "first_limit_up_time": "13:30:06",
-        "last_limit_up_time": "14:04:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "300192",
-        "name": "科德教育",
-        "reason": "教育",
-        "concepts": [],
-        "amount": 565442320.0,
-        "turnover_rate": 7.2,
-        "first_limit_up_time": "13:30:06",
-        "last_limit_up_time": "14:04:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002903",
-        "name": "宇环数控",
-        "reason": "橡胶",
-        "concepts": [],
-        "amount": 183146539.0,
-        "turnover_rate": 8.78,
-        "first_limit_up_time": "13:30:18",
-        "last_limit_up_time": "14:24:12",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002903",
-        "name": "宇环数控",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 183146539.0,
-        "turnover_rate": 8.78,
-        "first_limit_up_time": "13:30:18",
-        "last_limit_up_time": "14:24:12",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002903",
-        "name": "宇环数控",
-        "reason": "橡胶",
-        "concepts": [],
-        "amount": 183146539.0,
-        "turnover_rate": 8.78,
-        "first_limit_up_time": "13:30:18",
-        "last_limit_up_time": "14:24:12",
         "consecutive_boards": 1
       },
       {
@@ -2945,6 +3253,28 @@
         "first_limit_up_time": "13:31:19",
         "last_limit_up_time": "13:47:46",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002815",
+        "name": "崇达技术",
+        "reason": "元件",
+        "concepts": [],
+        "amount": 3512078128.0,
+        "turnover_rate": 28.08,
+        "first_limit_up_time": "13:31:24",
+        "last_limit_up_time": "14:10:21",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002815",
+        "name": "崇达技术",
+        "reason": "元件",
+        "concepts": [],
+        "amount": 3512078128.0,
+        "turnover_rate": 28.08,
+        "first_limit_up_time": "13:31:24",
+        "last_limit_up_time": "14:10:21",
+        "consecutive_boards": 2
       },
       {
         "code": "001389",
@@ -3123,14 +3453,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000571",
-        "name": "新大洲A",
-        "reason": "煤炭开采",
+        "code": "002768",
+        "name": "国恩股份",
+        "reason": "塑料",
         "concepts": [],
-        "amount": 141083953.0,
-        "turnover_rate": 4.55,
-        "first_limit_up_time": "13:40:15",
-        "last_limit_up_time": "13:40:15",
+        "amount": 315284528.0,
+        "turnover_rate": 2.57,
+        "first_limit_up_time": "13:38:48",
+        "last_limit_up_time": "13:38:48",
         "consecutive_boards": 1
       },
       {
@@ -3142,28 +3472,6 @@
         "turnover_rate": 4.55,
         "first_limit_up_time": "13:40:15",
         "last_limit_up_time": "13:40:15",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002527",
-        "name": "新时达",
-        "reason": "专用设备",
-        "concepts": [],
-        "amount": 160069004.0,
-        "turnover_rate": 3.06,
-        "first_limit_up_time": "13:40:39",
-        "last_limit_up_time": "14:18:42",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002527",
-        "name": "新时达",
-        "reason": "专用设备",
-        "concepts": [],
-        "amount": 160069004.0,
-        "turnover_rate": 3.06,
-        "first_limit_up_time": "13:40:39",
-        "last_limit_up_time": "14:18:42",
         "consecutive_boards": 1
       },
       {
@@ -3211,17 +3519,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603683",
-        "name": "晶华新材",
-        "reason": "化学制品",
-        "concepts": [],
-        "amount": 309400928.0,
-        "turnover_rate": 8.4,
-        "first_limit_up_time": "13:41:19",
-        "last_limit_up_time": "14:18:55",
-        "consecutive_boards": 1
-      },
-      {
         "code": "001373",
         "name": "翔腾新材",
         "reason": "光学光电",
@@ -3255,17 +3552,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000938",
-        "name": "紫光股份",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 3186142512.0,
-        "turnover_rate": 4.9,
-        "first_limit_up_time": "13:41:27",
-        "last_limit_up_time": "13:41:27",
-        "consecutive_boards": 1
-      },
-      {
         "code": "001267",
         "name": "汇绿生态",
         "reason": "通信设备",
@@ -3274,39 +3560,6 @@
         "turnover_rate": 4.25,
         "first_limit_up_time": "13:41:33",
         "last_limit_up_time": "13:41:33",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603068",
-        "name": "博通集成",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 316514768.0,
-        "turnover_rate": 7.07,
-        "first_limit_up_time": "13:42:11",
-        "last_limit_up_time": "14:17:50",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603068",
-        "name": "博通集成",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 316514768.0,
-        "turnover_rate": 7.07,
-        "first_limit_up_time": "13:42:11",
-        "last_limit_up_time": "14:17:50",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603068",
-        "name": "博通集成",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 316514768.0,
-        "turnover_rate": 7.07,
-        "first_limit_up_time": "13:42:11",
-        "last_limit_up_time": "14:17:50",
         "consecutive_boards": 1
       },
       {
@@ -3409,17 +3662,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000962",
-        "name": "东方钽业",
-        "reason": "小金属",
-        "concepts": [],
-        "amount": 551780176.0,
-        "turnover_rate": 3.57,
-        "first_limit_up_time": "13:44:42",
-        "last_limit_up_time": "13:44:42",
-        "consecutive_boards": 1
-      },
-      {
         "code": "688048",
         "name": "长光华芯",
         "reason": "半导体",
@@ -3428,39 +3670,6 @@
         "turnover_rate": 8.97,
         "first_limit_up_time": "13:44:50",
         "last_limit_up_time": "13:58:26",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603929",
-        "name": "亚翔集成",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 388245728.0,
-        "turnover_rate": 2.3,
-        "first_limit_up_time": "13:44:52",
-        "last_limit_up_time": "13:44:52",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603929",
-        "name": "亚翔集成",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 388245728.0,
-        "turnover_rate": 2.3,
-        "first_limit_up_time": "13:44:52",
-        "last_limit_up_time": "13:44:52",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603929",
-        "name": "亚翔集成",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 388245728.0,
-        "turnover_rate": 2.3,
-        "first_limit_up_time": "13:44:52",
-        "last_limit_up_time": "13:44:52",
         "consecutive_boards": 1
       },
       {
@@ -3585,39 +3794,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "605289",
-        "name": "罗曼股份",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 204181361.0,
-        "turnover_rate": 2.75,
-        "first_limit_up_time": "13:46:16",
-        "last_limit_up_time": "13:59:55",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "605289",
-        "name": "罗曼股份",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 204181361.0,
-        "turnover_rate": 2.75,
-        "first_limit_up_time": "13:46:16",
-        "last_limit_up_time": "13:59:55",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "605289",
-        "name": "罗曼股份",
-        "reason": "专业工程",
-        "concepts": [],
-        "amount": 204181361.0,
-        "turnover_rate": 2.75,
-        "first_limit_up_time": "13:46:16",
-        "last_limit_up_time": "13:59:55",
-        "consecutive_boards": 1
-      },
-      {
         "code": "600206",
         "name": "有研新材",
         "reason": "半导体",
@@ -3640,8 +3816,8 @@
         "consecutive_boards": 1
       },
       {
-        "code": "688702",
-        "name": "盛科通信-U",
+        "code": "688521",
+        "name": "芯原股份",
         "reason": "半导体",
         "concepts": [],
         "amount": 2534885936.0,
@@ -3684,17 +3860,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002687",
-        "name": "乔治白",
-        "reason": "服装家纺",
-        "concepts": [],
-        "amount": 135854762.0,
-        "turnover_rate": 5.46,
-        "first_limit_up_time": "13:46:48",
-        "last_limit_up_time": "14:50:33",
-        "consecutive_boards": 1
-      },
-      {
         "code": "603172",
         "name": "万丰股份",
         "reason": "化学制品",
@@ -3717,36 +3882,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "688019",
-        "name": "安集科技",
-        "reason": "电子化学",
+        "code": "688072",
+        "name": "拓荆科技",
+        "reason": "半导体",
         "concepts": [],
-        "amount": 2242832976.0,
-        "turnover_rate": 4.61,
-        "first_limit_up_time": "13:47:43",
-        "last_limit_up_time": "14:46:13",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688019",
-        "name": "安集科技",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 2242832976.0,
-        "turnover_rate": 4.61,
-        "first_limit_up_time": "13:47:43",
-        "last_limit_up_time": "14:46:13",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688019",
-        "name": "安集科技",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 2242832976.0,
-        "turnover_rate": 4.61,
-        "first_limit_up_time": "13:47:43",
-        "last_limit_up_time": "14:46:13",
+        "amount": 4405383936.0,
+        "turnover_rate": 3.09,
+        "first_limit_up_time": "13:47:31",
+        "last_limit_up_time": "14:00:10",
         "consecutive_boards": 1
       },
       {
@@ -3794,6 +3937,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "603757",
+        "name": "大元泵业",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 247768703.0,
+        "turnover_rate": 4.13,
+        "first_limit_up_time": "13:48:30",
+        "last_limit_up_time": "13:58:36",
+        "consecutive_boards": 1
+      },
+      {
         "code": "002636",
         "name": "金安国纪",
         "reason": "元件",
@@ -3816,20 +3970,9 @@
         "consecutive_boards": 1
       },
       {
-        "code": "300666",
-        "name": "江丰电子",
-        "reason": "工业金",
-        "concepts": [],
-        "amount": 138124301.0,
-        "turnover_rate": 2.0,
-        "first_limit_up_time": "13:49:18",
-        "last_limit_up_time": "13:49:18",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "301086",
-        "name": "鸿富瀚",
-        "reason": "工业金",
+        "code": "002988",
+        "name": "豪美新材",
+        "reason": "工业金属",
         "concepts": [],
         "amount": 138124301.0,
         "turnover_rate": 2.0,
@@ -3915,36 +4058,25 @@
         "consecutive_boards": 1
       },
       {
-        "code": "300672",
-        "name": "国科微",
+        "code": "001309",
+        "name": "德明利",
         "reason": "半导体",
         "concepts": [],
-        "amount": 1305451648.0,
-        "turnover_rate": 5.66,
-        "first_limit_up_time": "13:59:48",
-        "last_limit_up_time": "14:25:18",
+        "amount": 3716307104.0,
+        "turnover_rate": 9.6,
+        "first_limit_up_time": "14:00:06",
+        "last_limit_up_time": "14:13:00",
         "consecutive_boards": 1
       },
       {
-        "code": "300672",
-        "name": "国科微",
+        "code": "001309",
+        "name": "德明利",
         "reason": "半导体",
         "concepts": [],
-        "amount": 1305451648.0,
-        "turnover_rate": 5.66,
-        "first_limit_up_time": "13:59:48",
-        "last_limit_up_time": "14:25:18",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "300672",
-        "name": "国科微",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 1305451648.0,
-        "turnover_rate": 5.66,
-        "first_limit_up_time": "13:59:48",
-        "last_limit_up_time": "14:25:18",
+        "amount": 3716307104.0,
+        "turnover_rate": 9.6,
+        "first_limit_up_time": "14:00:06",
+        "last_limit_up_time": "14:13:00",
         "consecutive_boards": 1
       },
       {
@@ -3967,83 +4099,6 @@
         "turnover_rate": 6.05,
         "first_limit_up_time": "14:00:25",
         "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688035",
-        "name": "德邦科技",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 451976336.0,
-        "turnover_rate": 6.05,
-        "first_limit_up_time": "14:00:25",
-        "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688035",
-        "name": "德邦科技",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 451976336.0,
-        "turnover_rate": 6.05,
-        "first_limit_up_time": "14:00:25",
-        "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688035",
-        "name": "德邦科技",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 451976336.0,
-        "turnover_rate": 6.05,
-        "first_limit_up_time": "14:00:25",
-        "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688072",
-        "name": "优迅股份",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 314111680.0,
-        "turnover_rate": 12.83,
-        "first_limit_up_time": "14:01:56",
-        "last_limit_up_time": "14:24:17",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688807",
-        "name": "优迅股份",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 314111680.0,
-        "turnover_rate": 12.83,
-        "first_limit_up_time": "14:01:56",
-        "last_limit_up_time": "14:24:17",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688807",
-        "name": "优迅股份",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 314111680.0,
-        "turnover_rate": 12.83,
-        "first_limit_up_time": "14:01:56",
-        "last_limit_up_time": "14:24:17",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688807",
-        "name": "优迅股份",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 314111680.0,
-        "turnover_rate": 12.83,
-        "first_limit_up_time": "14:01:56",
-        "last_limit_up_time": "14:24:17",
         "consecutive_boards": 1
       },
       {
@@ -4080,39 +4135,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "688362",
-        "name": "甬矽电子",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 1087861712.0,
-        "turnover_rate": 6.63,
-        "first_limit_up_time": "14:03:12",
-        "last_limit_up_time": "14:17:54",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688362",
-        "name": "甬矽电子",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 1087861712.0,
-        "turnover_rate": 6.63,
-        "first_limit_up_time": "14:03:12",
-        "last_limit_up_time": "14:17:54",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688362",
-        "name": "甬矽电子",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 1087861712.0,
-        "turnover_rate": 6.63,
-        "first_limit_up_time": "14:03:12",
-        "last_limit_up_time": "14:17:54",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002631",
         "name": "德尔未来",
         "reason": "家居用品",
@@ -4124,14 +4146,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603228",
-        "name": "景旺电子",
-        "reason": "元件",
+        "code": "301421",
+        "name": "波长光电",
+        "reason": "光学光电",
         "concepts": [],
-        "amount": 3412419984.0,
-        "turnover_rate": 5.62,
-        "first_limit_up_time": "14:05:20",
-        "last_limit_up_time": "14:05:20",
+        "amount": 854020704.0,
+        "turnover_rate": 19.94,
+        "first_limit_up_time": "14:04:54",
+        "last_limit_up_time": "14:29:45",
         "consecutive_boards": 1
       },
       {
@@ -4179,17 +4201,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "600114",
-        "name": "东睦股份",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 344348432.0,
-        "turnover_rate": 3.33,
-        "first_limit_up_time": "14:06:04",
-        "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
         "code": "000021",
         "name": "深科技",
         "reason": "消费电子",
@@ -4198,6 +4209,39 @@
         "turnover_rate": 4.71,
         "first_limit_up_time": "14:06:12",
         "last_limit_up_time": "14:06:12",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "301086",
+        "name": "鸿富瀚",
+        "reason": "消费电子",
+        "concepts": [],
+        "amount": 496783632.0,
+        "turnover_rate": 7.95,
+        "first_limit_up_time": "14:11:21",
+        "last_limit_up_time": "14:42:42",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "300480",
+        "name": "光力科技",
+        "reason": "专用设备",
+        "concepts": [],
+        "amount": 504124656.0,
+        "turnover_rate": 8.1,
+        "first_limit_up_time": "14:12:36",
+        "last_limit_up_time": "14:25:51",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "605208",
+        "name": "永茂泰",
+        "reason": "工业金属",
+        "concepts": [],
+        "amount": 85316095.0,
+        "turnover_rate": 2.84,
+        "first_limit_up_time": "14:12:46",
+        "last_limit_up_time": "14:53:37",
         "consecutive_boards": 1
       },
       {
@@ -4311,17 +4355,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "600667",
-        "name": "太极实业",
-        "reason": "工程咨询",
-        "concepts": [],
-        "amount": 1638682880.0,
-        "turnover_rate": 6.78,
-        "first_limit_up_time": "14:24:03",
-        "last_limit_up_time": "14:24:03",
-        "consecutive_boards": 1
-      },
-      {
         "code": "603002",
         "name": "宏昌电子",
         "reason": "电子化学",
@@ -4330,28 +4363,6 @@
         "turnover_rate": 5.87,
         "first_limit_up_time": "14:24:39",
         "last_limit_up_time": "14:40:36",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603002",
-        "name": "宏昌电子",
-        "reason": "电子化学",
-        "concepts": [],
-        "amount": 786462272.0,
-        "turnover_rate": 5.87,
-        "first_limit_up_time": "14:24:39",
-        "last_limit_up_time": "14:40:36",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603661",
-        "name": "恒林股份",
-        "reason": "家居用品",
-        "concepts": [],
-        "amount": 82688724.0,
-        "turnover_rate": 2.54,
-        "first_limit_up_time": "14:24:54",
-        "last_limit_up_time": "14:24:54",
         "consecutive_boards": 1
       },
       {
@@ -4377,14 +4388,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "688757",
-        "name": "胜科纳米",
-        "reason": "专业服务",
+        "code": "603986",
+        "name": "兆易创新",
+        "reason": "半导体",
         "concepts": [],
-        "amount": 1201004000.0,
-        "turnover_rate": 21.0,
-        "first_limit_up_time": "14:25:40",
-        "last_limit_up_time": "14:31:13",
+        "amount": 9033128192.0,
+        "turnover_rate": 6.45,
+        "first_limit_up_time": "14:26:07",
+        "last_limit_up_time": "14:26:07",
         "consecutive_boards": 1
       },
       {
@@ -4452,6 +4463,28 @@
         "first_limit_up_time": "14:27:24",
         "last_limit_up_time": "14:27:24",
         "consecutive_boards": 1
+      },
+      {
+        "code": "000603",
+        "name": "盛达资源",
+        "reason": "贵金属",
+        "concepts": [],
+        "amount": 1580914608.0,
+        "turnover_rate": 9.53,
+        "first_limit_up_time": "14:27:36",
+        "last_limit_up_time": "14:27:36",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "000603",
+        "name": "盛达资源",
+        "reason": "贵金属",
+        "concepts": [],
+        "amount": 1580914608.0,
+        "turnover_rate": 9.53,
+        "first_limit_up_time": "14:27:36",
+        "last_limit_up_time": "14:27:36",
+        "consecutive_boards": 2
       },
       {
         "code": "600460",
@@ -4553,6 +4586,28 @@
         "consecutive_boards": 1
       },
       {
+        "code": "002565",
+        "name": "顺灏股份",
+        "reason": "包装印刷",
+        "concepts": [],
+        "amount": 1882704096.0,
+        "turnover_rate": 20.27,
+        "first_limit_up_time": "14:32:30",
+        "last_limit_up_time": "14:32:30",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002565",
+        "name": "顺灏股份",
+        "reason": "包装印刷",
+        "concepts": [],
+        "amount": 1882704096.0,
+        "turnover_rate": 20.27,
+        "first_limit_up_time": "14:32:30",
+        "last_limit_up_time": "14:32:30",
+        "consecutive_boards": 2
+      },
+      {
         "code": "600498",
         "name": "烽火通信",
         "reason": "通信设备",
@@ -4575,23 +4630,23 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002885",
-        "name": "京泉华",
-        "reason": "其他电子",
-        "concepts": [],
-        "amount": 204782328.0,
-        "turnover_rate": 4.88,
-        "first_limit_up_time": "14:34:12",
-        "last_limit_up_time": "14:34:12",
-        "consecutive_boards": 1
-      },
-      {
         "code": "000657",
         "name": "中钨高新",
         "reason": "小金属",
         "concepts": [],
         "amount": 2344273712.0,
         "turnover_rate": 4.64,
+        "first_limit_up_time": "14:34:12",
+        "last_limit_up_time": "14:34:12",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002885",
+        "name": "京泉华",
+        "reason": "其他电子",
+        "concepts": [],
+        "amount": 204782328.0,
+        "turnover_rate": 4.88,
         "first_limit_up_time": "14:34:12",
         "last_limit_up_time": "14:34:12",
         "consecutive_boards": 1
@@ -4806,14 +4861,47 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603738",
-        "name": "泰晶科技",
-        "reason": "元件",
+        "code": "301611",
+        "name": "珂玛科技",
+        "reason": "半导体",
         "concepts": [],
-        "amount": 501671264.0,
-        "turnover_rate": 6.36,
-        "first_limit_up_time": "14:42:47",
-        "last_limit_up_time": "14:42:47",
+        "amount": 771244400.0,
+        "turnover_rate": 8.83,
+        "first_limit_up_time": "14:41:30",
+        "last_limit_up_time": "14:43:27",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603063",
+        "name": "禾望电气",
+        "reason": "风电设备",
+        "concepts": [],
+        "amount": 393145392.0,
+        "turnover_rate": 4.77,
+        "first_limit_up_time": "14:41:32",
+        "last_limit_up_time": "15:00:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002971",
+        "name": "和远气体",
+        "reason": "化学制品",
+        "concepts": [],
+        "amount": 247853053.0,
+        "turnover_rate": 5.11,
+        "first_limit_up_time": "14:41:54",
+        "last_limit_up_time": "14:55:33",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603033",
+        "name": "三维股份",
+        "reason": "橡胶",
+        "concepts": [],
+        "amount": 65629844.0,
+        "turnover_rate": 1.18,
+        "first_limit_up_time": "14:42:32",
+        "last_limit_up_time": "14:42:32",
         "consecutive_boards": 1
       },
       {
@@ -4825,17 +4913,6 @@
         "turnover_rate": 6.36,
         "first_limit_up_time": "14:42:47",
         "last_limit_up_time": "14:42:47",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002850",
-        "name": "科达利",
-        "reason": "电池",
-        "concepts": [],
-        "amount": 794851936.0,
-        "turnover_rate": 2.6,
-        "first_limit_up_time": "14:43:21",
-        "last_limit_up_time": "14:47:09",
         "consecutive_boards": 1
       },
       {
@@ -4927,6 +5004,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "600176",
+        "name": "中国巨石",
+        "reason": "玻璃玻纤",
+        "concepts": [],
+        "amount": 5535496192.0,
+        "turnover_rate": 5.11,
+        "first_limit_up_time": "14:44:31",
+        "last_limit_up_time": "14:44:31",
+        "consecutive_boards": 1
+      },
+      {
         "code": "002428",
         "name": "云南锗业",
         "reason": "小金属",
@@ -4960,6 +5048,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "002453",
+        "name": "华软科技",
+        "reason": "化学制品",
+        "concepts": [],
+        "amount": 502971552.0,
+        "turnover_rate": 16.81,
+        "first_limit_up_time": "14:46:45",
+        "last_limit_up_time": "14:47:51",
+        "consecutive_boards": 2
+      },
+      {
         "code": "688419",
         "name": "耐科装备",
         "reason": "半导体",
@@ -4968,17 +5067,6 @@
         "turnover_rate": 4.77,
         "first_limit_up_time": "14:47:02",
         "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603859",
-        "name": "能科科技",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 302353568.0,
-        "turnover_rate": 3.88,
-        "first_limit_up_time": "14:47:07",
-        "last_limit_up_time": "14:47:07",
         "consecutive_boards": 1
       },
       {
@@ -5037,17 +5125,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000977",
-        "name": "浪潮信息",
-        "reason": "计算机设",
-        "concepts": [],
-        "amount": 3293709184.0,
-        "turnover_rate": 4.97,
-        "first_limit_up_time": "14:48:12",
-        "last_limit_up_time": "14:49:30",
-        "consecutive_boards": 1
-      },
-      {
         "code": "600345",
         "name": "长江通信",
         "reason": "通信设备",
@@ -5056,28 +5133,6 @@
         "turnover_rate": 5.54,
         "first_limit_up_time": "14:48:13",
         "last_limit_up_time": "14:48:13",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "600345",
-        "name": "长江通信",
-        "reason": "通信设备",
-        "concepts": [],
-        "amount": 385286304.0,
-        "turnover_rate": 5.54,
-        "first_limit_up_time": "14:48:13",
-        "last_limit_up_time": "14:48:13",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603380",
-        "name": "易德龙",
-        "reason": "消费电子",
-        "concepts": [],
-        "amount": 77186611.0,
-        "turnover_rate": 2.1,
-        "first_limit_up_time": "14:48:16",
-        "last_limit_up_time": "14:48:16",
         "consecutive_boards": 1
       },
       {
@@ -5114,17 +5169,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603918",
-        "name": "金桥信息",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 129216068.0,
-        "turnover_rate": 4.13,
-        "first_limit_up_time": "14:48:51",
-        "last_limit_up_time": "14:48:51",
-        "consecutive_boards": 1
-      },
-      {
         "code": "688610",
         "name": "埃科光电",
         "reason": "通用设备",
@@ -5133,28 +5177,6 @@
         "turnover_rate": 4.65,
         "first_limit_up_time": "14:49:28",
         "last_limit_up_time": "14:49:28",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688610",
-        "name": "埃科光电",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 173287788.0,
-        "turnover_rate": 4.65,
-        "first_limit_up_time": "14:49:28",
-        "last_limit_up_time": "14:49:28",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "600651",
-        "name": "飞乐音响",
-        "reason": "汽车零部",
-        "concepts": [],
-        "amount": 156510443.0,
-        "turnover_rate": 1.48,
-        "first_limit_up_time": "14:50:09",
-        "last_limit_up_time": "14:50:09",
         "consecutive_boards": 1
       },
       {
@@ -5191,17 +5213,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "600602",
-        "name": "云赛智联",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 526216256.0,
-        "turnover_rate": 3.53,
-        "first_limit_up_time": "14:51:14",
-        "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
         "code": "920592",
         "name": "华信永道",
         "reason": "软件开发",
@@ -5213,14 +5224,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "920592",
-        "name": "华信永道",
-        "reason": "软件开发",
+        "code": "688668",
+        "name": "鼎通科技",
+        "reason": "通信设备",
         "concepts": [],
-        "amount": 240798848.0,
-        "turnover_rate": 19.29,
-        "first_limit_up_time": "14:51:28",
-        "last_limit_up_time": "14:51:28",
+        "amount": 975880688.0,
+        "turnover_rate": 7.91,
+        "first_limit_up_time": "14:51:43",
+        "last_limit_up_time": "14:51:43",
         "consecutive_boards": 1
       },
       {
@@ -5232,28 +5243,6 @@
         "turnover_rate": 5.44,
         "first_limit_up_time": "14:52:06",
         "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "688593",
-        "name": "新相微",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 483686048.0,
-        "turnover_rate": 5.44,
-        "first_limit_up_time": "14:52:06",
-        "last_limit_up_time": "15:00:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "301660",
-        "name": "粤芯半导-U",
-        "reason": "半导体",
-        "concepts": [],
-        "amount": 2829471184.0,
-        "turnover_rate": 38.89,
-        "first_limit_up_time": "14:52:18",
-        "last_limit_up_time": "14:52:18",
         "consecutive_boards": 1
       },
       {
@@ -5276,6 +5265,17 @@
         "turnover_rate": 5.07,
         "first_limit_up_time": "14:52:40",
         "last_limit_up_time": "14:52:40",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 3004788336.0,
+        "turnover_rate": 2.8,
+        "first_limit_up_time": "14:52:48",
+        "last_limit_up_time": "15:00:00",
         "consecutive_boards": 1
       },
       {
