@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 15:50:54",
+  "generated_at": "2026-12-04 19:19:45",
   "latest_trade_date": "2026-12-04",
   "summary": [
     {
@@ -30,26 +30,15 @@
   "limit_up_details_by_date": {
     "2026-12-02": [
       {
-        "code": "000158",
-        "name": "常山北明",
-        "reason": "IT服务Ⅱ",
+        "code": "002026",
+        "name": "山东威达",
+        "reason": "通用设备",
         "concepts": [],
-        "amount": 602479952.0,
-        "turnover_rate": 1.86,
+        "amount": 1155133888.0,
+        "turnover_rate": 19.01,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 5
-      },
-      {
-        "code": "603608",
-        "name": "天创股份",
-        "reason": "服装家纺",
-        "concepts": [],
-        "amount": 138715225.0,
-        "turnover_rate": 1.66,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 4
+        "last_limit_up_time": "14:29:48",
+        "consecutive_boards": 1
       },
       {
         "code": "000716",
@@ -63,14 +52,14 @@
         "consecutive_boards": 3
       },
       {
-        "code": "002642",
-        "name": "荣联科技",
-        "reason": "IT服务Ⅱ",
+        "code": "603687",
+        "name": "大胜达",
+        "reason": "包装印刷",
         "concepts": [],
-        "amount": 358979232.0,
-        "turnover_rate": 4.74,
+        "amount": 1470099680.0,
+        "turnover_rate": 17.29,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
+        "last_limit_up_time": "13:27:03",
         "consecutive_boards": 1
       },
       {
@@ -85,25 +74,47 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603687",
-        "name": "大胜达",
-        "reason": "包装印刷",
+        "code": "603608",
+        "name": "天创股份",
+        "reason": "服装家纺",
         "concepts": [],
-        "amount": 1470099680.0,
-        "turnover_rate": 17.29,
+        "amount": 138715225.0,
+        "turnover_rate": 1.66,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "13:27:03",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 4
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 358979232.0,
+        "turnover_rate": 4.74,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
         "consecutive_boards": 1
       },
       {
-        "code": "002026",
-        "name": "山东威达",
-        "reason": "通用设备",
+        "code": "000158",
+        "name": "常山北明",
+        "reason": "IT服务Ⅱ",
         "concepts": [],
-        "amount": 1155133888.0,
-        "turnover_rate": 19.01,
+        "amount": 602479952.0,
+        "turnover_rate": 1.86,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "14:29:48",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 5
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "reason": "酒店餐饮",
+        "concepts": [],
+        "amount": 83324104.0,
+        "turnover_rate": 2.68,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:30:00",
         "consecutive_boards": 1
       },
       {
@@ -113,17 +124,6 @@
         "concepts": [],
         "amount": 85901255.0,
         "turnover_rate": 1.38,
-        "first_limit_up_time": "09:30:00",
-        "last_limit_up_time": "09:30:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "000721",
-        "name": "西安饮食",
-        "reason": "酒店餐饮",
-        "concepts": [],
-        "amount": 83324104.0,
-        "turnover_rate": 2.68,
         "first_limit_up_time": "09:30:00",
         "last_limit_up_time": "09:30:00",
         "consecutive_boards": 1
@@ -967,17 +967,6 @@
     ],
     "2026-12-03": [
       {
-        "code": "000158",
-        "name": "常山北明",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 6443822336.0,
-        "turnover_rate": 18.17,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:33:36",
-        "consecutive_boards": 6
-      },
-      {
         "code": "002037",
         "name": "保利联合",
         "reason": "化学制品",
@@ -998,6 +987,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 1
+      },
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 6443822336.0,
+        "turnover_rate": 18.17,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:33:36",
+        "consecutive_boards": 6
       },
       {
         "code": "002226",
@@ -1033,17 +1033,6 @@
         "consecutive_boards": 2
       },
       {
-        "code": "000536",
-        "name": "华映科技",
-        "reason": "光学光电",
-        "concepts": [],
-        "amount": 299642688.0,
-        "turnover_rate": 3.01,
-        "first_limit_up_time": "09:30:00",
-        "last_limit_up_time": "09:30:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002096",
         "name": "易普力",
         "reason": "化学制品",
@@ -1053,6 +1042,17 @@
         "first_limit_up_time": "09:30:00",
         "last_limit_up_time": "09:30:00",
         "consecutive_boards": 1
+      },
+      {
+        "code": "000536",
+        "name": "华映科技",
+        "reason": "光学光电",
+        "concepts": [],
+        "amount": 299642688.0,
+        "turnover_rate": 3.01,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:30:00",
+        "consecutive_boards": 2
       },
       {
         "code": "600500",
