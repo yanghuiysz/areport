@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 15:06:06",
+  "generated_at": "2026-12-07 20:43:58",
   "latest_trade_date": "2026-12-07",
   "summary": [
     {
@@ -52,23 +52,23 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002246",
-        "name": "北化股份",
-        "reason": "化学制品",
-        "concepts": [],
-        "amount": 75833048.0,
-        "turnover_rate": 0.56,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002037",
         "name": "保利联合",
         "reason": "化学制品",
         "concepts": [],
         "amount": 46238966.0,
         "turnover_rate": 1.16,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002246",
+        "name": "北化股份",
+        "reason": "化学制品",
+        "concepts": [],
+        "amount": 75833048.0,
+        "turnover_rate": 0.56,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 1
@@ -272,17 +272,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002131",
-        "name": "利欧股份",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 2603199392.0,
-        "turnover_rate": 10.22,
-        "first_limit_up_time": "09:37:33",
-        "last_limit_up_time": "10:23:12",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002383",
         "name": "合众思壮",
         "reason": "军工电子",
@@ -291,6 +280,17 @@
         "turnover_rate": 2.08,
         "first_limit_up_time": "09:37:33",
         "last_limit_up_time": "09:37:33",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 2603199392.0,
+        "turnover_rate": 10.22,
+        "first_limit_up_time": "09:37:33",
+        "last_limit_up_time": "10:23:12",
         "consecutive_boards": 1
       },
       {
@@ -1000,17 +1000,6 @@
     ],
     "2026-12-04": [
       {
-        "code": "000555",
-        "name": "神州信息",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 208107290.0,
-        "turnover_rate": 1.81,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002226",
         "name": "江南化工",
         "reason": "化学制品",
@@ -1028,6 +1017,17 @@
         "concepts": [],
         "amount": 269531872.0,
         "turnover_rate": 1.89,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 208107290.0,
+        "turnover_rate": 1.81,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 2
