@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 12:22:14",
+  "generated_at": "2026-12-08 15:27:11",
   "latest_trade_date": "2026-12-08",
   "summary": [
     {
@@ -30,34 +30,12 @@
   "limit_up_details_by_date": {
     "2026-12-04": [
       {
-        "code": "000555",
-        "name": "神州信息",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 208107290.0,
-        "turnover_rate": 1.81,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002226",
         "name": "江南化工",
         "reason": "化学制品",
         "concepts": [],
         "amount": 1422989248.0,
         "turnover_rate": 7.2,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
-        "code": "002268",
-        "name": "电科网安",
-        "reason": "计算机设",
-        "concepts": [],
-        "amount": 269531872.0,
-        "turnover_rate": 1.89,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 2
@@ -74,6 +52,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "002268",
+        "name": "电科网安",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 269531872.0,
+        "turnover_rate": 1.89,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
+      },
+      {
         "code": "603838",
         "name": "四通股份",
         "reason": "家居用品",
@@ -83,6 +72,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 1
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 208107290.0,
+        "turnover_rate": 1.81,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
       },
       {
         "code": "600198",
