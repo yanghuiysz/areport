@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 17:07:09",
+  "generated_at": "2026-12-11 20:46:59",
   "latest_trade_date": "2026-12-11",
   "summary": [
     {
@@ -30,17 +30,6 @@
   "limit_up_details_by_date": {
     "2026-12-09": [
       {
-        "code": "000721",
-        "name": "西安饮食",
-        "reason": "酒店餐饮",
-        "concepts": [],
-        "amount": 92893599.0,
-        "turnover_rate": 2.4,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 3
-      },
-      {
         "code": "000521",
         "name": "长虹美菱",
         "reason": "白色家电",
@@ -50,6 +39,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "14:29:06",
         "consecutive_boards": 4
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "reason": "酒店餐饮",
+        "concepts": [],
+        "amount": 92893599.0,
+        "turnover_rate": 2.4,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 3
       },
       {
         "code": "002786",
@@ -626,17 +626,6 @@
         "consecutive_boards": 3
       },
       {
-        "code": "002248",
-        "name": "华东数控",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 726261200.0,
-        "turnover_rate": 23.5,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "14:34:54",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002685",
         "name": "华东重机",
         "reason": "工程机械",
@@ -645,6 +634,17 @@
         "turnover_rate": 8.84,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:51:15",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002248",
+        "name": "华东数控",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 726261200.0,
+        "turnover_rate": 23.5,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "14:34:54",
         "consecutive_boards": 1
       },
       {
