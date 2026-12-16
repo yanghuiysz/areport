@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 17:55:25",
+  "generated_at": "2026-12-16 20:01:29",
   "latest_trade_date": "2026-12-16",
   "summary": [
     {
@@ -30,15 +30,15 @@
   "limit_up_details_by_date": {
     "2026-12-14": [
       {
-        "code": "600797",
-        "name": "浙大网新",
-        "reason": "IT服务Ⅱ",
+        "code": "002364",
+        "name": "中恒电气",
+        "reason": "其他电源",
         "concepts": [],
-        "amount": 157960583.0,
-        "turnover_rate": 1.72,
+        "amount": 79964664.0,
+        "turnover_rate": 0.61,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 3
+        "consecutive_boards": 1
       },
       {
         "code": "002432",
@@ -52,26 +52,15 @@
         "consecutive_boards": 2
       },
       {
-        "code": "002364",
-        "name": "中恒电气",
-        "reason": "其他电源",
+        "code": "001259",
+        "name": "利仁科技",
+        "reason": "小家电",
         "concepts": [],
-        "amount": 79964664.0,
-        "turnover_rate": 0.61,
+        "amount": 27758034.0,
+        "turnover_rate": 1.59,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:30:54",
         "consecutive_boards": 1
-      },
-      {
-        "code": "600126",
-        "name": "杭钢股份",
-        "reason": "普钢",
-        "concepts": [],
-        "amount": 176752190.0,
-        "turnover_rate": 0.8,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
       },
       {
         "code": "000818",
@@ -85,6 +74,28 @@
         "consecutive_boards": 2
       },
       {
+        "code": "600126",
+        "name": "杭钢股份",
+        "reason": "普钢",
+        "concepts": [],
+        "amount": 176752190.0,
+        "turnover_rate": 0.8,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "600797",
+        "name": "浙大网新",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 157960583.0,
+        "turnover_rate": 1.72,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 3
+      },
+      {
         "code": "000721",
         "name": "西安饮食",
         "reason": "酒店餐饮",
@@ -94,17 +105,6 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "14:45:54",
         "consecutive_boards": 6
-      },
-      {
-        "code": "001259",
-        "name": "利仁科技",
-        "reason": "小家电",
-        "concepts": [],
-        "amount": 27758034.0,
-        "turnover_rate": 1.59,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:30:54",
-        "consecutive_boards": 1
       },
       {
         "code": "600719",
