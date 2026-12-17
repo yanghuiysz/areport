@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 10:56:41",
+  "generated_at": "2026-12-17 14:10:38",
   "latest_trade_date": "2026-12-17",
   "summary": [
     {
@@ -483,6 +483,17 @@
         "consecutive_boards": 3
       },
       {
+        "code": "601777",
+        "name": "千里科技",
+        "reason": "乘用车",
+        "concepts": [],
+        "amount": 121049401.0,
+        "turnover_rate": 0.39,
+        "first_limit_up_time": "09:25:01",
+        "last_limit_up_time": "09:25:01",
+        "consecutive_boards": 1
+      },
+      {
         "code": "002133",
         "name": "广宇集团",
         "reason": "房地产开",
@@ -503,17 +514,6 @@
         "first_limit_up_time": "09:30:00",
         "last_limit_up_time": "09:30:00",
         "consecutive_boards": 1
-      },
-      {
-        "code": "002133",
-        "name": "兆威机电",
-        "reason": "电机Ⅱ",
-        "concepts": [],
-        "amount": 2012110512.0,
-        "turnover_rate": 8.97,
-        "first_limit_up_time": "09:31:39",
-        "last_limit_up_time": "11:16:09",
-        "consecutive_boards": 2
       },
       {
         "code": "003021",
@@ -615,7 +615,7 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000546",
+        "code": "000818",
         "name": "航锦科技",
         "reason": "化学原料",
         "concepts": [],
