@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 14:10:38",
+  "generated_at": "2026-12-17 16:47:45",
   "latest_trade_date": "2026-12-17",
   "summary": [
     {
@@ -494,17 +494,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002133",
-        "name": "广宇集团",
-        "reason": "房地产开",
-        "concepts": [],
-        "amount": 123766277.0,
-        "turnover_rate": 5.82,
-        "first_limit_up_time": "09:30:00",
-        "last_limit_up_time": "09:30:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002045",
         "name": "国光电器",
         "reason": "消费电子",
@@ -514,6 +503,17 @@
         "first_limit_up_time": "09:30:00",
         "last_limit_up_time": "09:30:00",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002133",
+        "name": "广宇集团",
+        "reason": "房地产开",
+        "concepts": [],
+        "amount": 123766277.0,
+        "turnover_rate": 5.82,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:30:00",
+        "consecutive_boards": 2
       },
       {
         "code": "003021",
