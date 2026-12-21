@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 16:48:51",
+  "generated_at": "2026-12-21 19:55:00",
   "latest_trade_date": "2026-12-21",
   "summary": [
     {
@@ -560,17 +560,6 @@
     ],
     "2026-12-18": [
       {
-        "code": "002583",
-        "name": "海能达",
-        "reason": "通信设备",
-        "concepts": [],
-        "amount": 223599917.0,
-        "turnover_rate": 1.7,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002045",
         "name": "国光电器",
         "reason": "消费电子",
@@ -580,6 +569,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 3
+      },
+      {
+        "code": "002583",
+        "name": "海能达",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 223599917.0,
+        "turnover_rate": 1.7,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
       },
       {
         "code": "002660",
@@ -923,17 +923,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002258",
-        "name": "利尔化学",
-        "reason": "农化制品",
-        "concepts": [],
-        "amount": 653137120.0,
-        "turnover_rate": 6.11,
-        "first_limit_up_time": "10:24:39",
-        "last_limit_up_time": "14:38:48",
-        "consecutive_boards": 1
-      },
-      {
         "code": "001317",
         "name": "三羊马",
         "reason": "物流",
@@ -943,6 +932,17 @@
         "first_limit_up_time": "10:24:39",
         "last_limit_up_time": "10:24:39",
         "consecutive_boards": 2
+      },
+      {
+        "code": "002258",
+        "name": "利尔化学",
+        "reason": "农化制品",
+        "concepts": [],
+        "amount": 653137120.0,
+        "turnover_rate": 6.11,
+        "first_limit_up_time": "10:24:39",
+        "last_limit_up_time": "14:38:48",
+        "consecutive_boards": 1
       },
       {
         "code": "002609",
