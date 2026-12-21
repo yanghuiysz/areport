@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 11:45:09",
+  "generated_at": "2026-12-21 16:48:51",
   "latest_trade_date": "2026-12-21",
   "summary": [
     {
@@ -29,6 +29,17 @@
   ],
   "limit_up_details_by_date": {
     "2026-12-17": [
+      {
+        "code": "601777",
+        "name": "千里科技",
+        "reason": "乘用车",
+        "concepts": [],
+        "amount": 61529364.0,
+        "turnover_rate": 0.18,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
+      },
       {
         "code": "000586",
         "name": "汇源通信",
@@ -522,17 +533,6 @@
         "turnover_rate": 3.49,
         "first_limit_up_time": "14:24:06",
         "last_limit_up_time": "14:42:24",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "003030",
-        "name": "祖名股份",
-        "reason": "农产品加",
-        "concepts": [],
-        "amount": 255699749.0,
-        "turnover_rate": 12.25,
-        "first_limit_up_time": "14:47:33",
-        "last_limit_up_time": "14:47:33",
         "consecutive_boards": 1
       },
       {
