@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 07:57:13",
+  "generated_at": "2026-12-22 11:27:01",
   "latest_trade_date": "2026-12-22",
   "summary": [
     {
@@ -393,17 +393,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "001317",
-        "name": "三羊马",
-        "reason": "物流",
-        "concepts": [],
-        "amount": 502560704.0,
-        "turnover_rate": 13.49,
-        "first_limit_up_time": "10:24:39",
-        "last_limit_up_time": "10:24:39",
-        "consecutive_boards": 2
-      },
-      {
         "code": "002258",
         "name": "利尔化学",
         "reason": "农化制品",
@@ -413,6 +402,17 @@
         "first_limit_up_time": "10:24:39",
         "last_limit_up_time": "14:38:48",
         "consecutive_boards": 1
+      },
+      {
+        "code": "001317",
+        "name": "三羊马",
+        "reason": "物流",
+        "concepts": [],
+        "amount": 502560704.0,
+        "turnover_rate": 13.49,
+        "first_limit_up_time": "10:24:39",
+        "last_limit_up_time": "10:24:39",
+        "consecutive_boards": 2
       },
       {
         "code": "002609",
@@ -582,6 +582,17 @@
     ],
     "2026-12-21": [
       {
+        "code": "000796",
+        "name": "凯撒旅业",
+        "reason": "旅游及景",
+        "concepts": [],
+        "amount": 78377268.0,
+        "turnover_rate": 1.58,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
+      },
+      {
         "code": "000573",
         "name": "粤宏远Ａ",
         "reason": "房地产开",
@@ -602,17 +613,6 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 3
-      },
-      {
-        "code": "000796",
-        "name": "凯撒旅业",
-        "reason": "旅游及景",
-        "concepts": [],
-        "amount": 78377268.0,
-        "turnover_rate": 1.58,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
       },
       {
         "code": "002482",
@@ -659,17 +659,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002368",
-        "name": "太极股份",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 350623664.0,
-        "turnover_rate": 3.62,
-        "first_limit_up_time": "09:30:18",
-        "last_limit_up_time": "09:30:18",
-        "consecutive_boards": 3
-      },
-      {
         "code": "605118",
         "name": "力鼎光电",
         "reason": "计算机设",
@@ -679,6 +668,17 @@
         "first_limit_up_time": "09:30:18",
         "last_limit_up_time": "09:30:18",
         "consecutive_boards": 1
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 350623664.0,
+        "turnover_rate": 3.62,
+        "first_limit_up_time": "09:30:18",
+        "last_limit_up_time": "09:30:18",
+        "consecutive_boards": 3
       },
       {
         "code": "003029",
