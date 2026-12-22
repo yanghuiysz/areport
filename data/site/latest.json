@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 14:55:59",
+  "generated_at": "2026-12-22 17:40:09",
   "latest_trade_date": "2026-12-22",
   "summary": [
     {
@@ -1121,14 +1121,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000555",
-        "name": "神州信息",
-        "reason": "IT服务Ⅱ",
+        "code": "002903",
+        "name": "宇环数控",
+        "reason": "通用设备",
         "concepts": [],
-        "amount": 1941809648.0,
-        "turnover_rate": 14.24,
-        "first_limit_up_time": "10:13:03",
-        "last_limit_up_time": "10:13:03",
+        "amount": 246810316.0,
+        "turnover_rate": 11.06,
+        "first_limit_up_time": "10:11:57",
+        "last_limit_up_time": "10:27:21",
         "consecutive_boards": 1
       },
       {
@@ -1418,25 +1418,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000066",
-        "name": "中国长城",
-        "reason": "计算机设",
+        "code": "001220",
+        "name": "世盟股份",
+        "reason": "物流",
         "concepts": [],
-        "amount": 4497119744.0,
-        "turnover_rate": 10.4,
-        "first_limit_up_time": "13:03:27",
-        "last_limit_up_time": "14:16:12",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "000525",
-        "name": "红太阳",
-        "reason": "农化制品",
-        "concepts": [],
-        "amount": 1002289840.0,
-        "turnover_rate": 17.11,
-        "first_limit_up_time": "13:05:48",
-        "last_limit_up_time": "14:09:36",
+        "amount": 126840685.0,
+        "turnover_rate": 18.72,
+        "first_limit_up_time": "13:08:39",
+        "last_limit_up_time": "13:08:39",
         "consecutive_boards": 1
       },
       {
@@ -1459,6 +1448,28 @@
         "turnover_rate": 6.11,
         "first_limit_up_time": "13:55:30",
         "last_limit_up_time": "13:55:30",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "001311",
+        "name": "多利科技",
+        "reason": "汽车零部",
+        "concepts": [],
+        "amount": 179177185.0,
+        "turnover_rate": 6.11,
+        "first_limit_up_time": "13:55:30",
+        "last_limit_up_time": "13:55:30",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "reason": "通信设备",
+        "concepts": [],
+        "amount": 1029942416.0,
+        "turnover_rate": 15.98,
+        "first_limit_up_time": "14:17:39",
+        "last_limit_up_time": "14:17:39",
         "consecutive_boards": 1
       },
       {
@@ -1492,17 +1503,6 @@
         "turnover_rate": 4.52,
         "first_limit_up_time": "14:37:23",
         "last_limit_up_time": "14:37:23",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "300465",
-        "name": "高伟达",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 573699024.0,
-        "turnover_rate": 11.74,
-        "first_limit_up_time": "14:44:24",
-        "last_limit_up_time": "14:44:24",
         "consecutive_boards": 1
       },
       {
