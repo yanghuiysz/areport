@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 07:49:31",
+  "generated_at": "2026-12-23 11:25:18",
   "latest_trade_date": "2026-12-23",
   "summary": [
     {
@@ -30,17 +30,6 @@
   "limit_up_details_by_date": {
     "2026-12-21": [
       {
-        "code": "000796",
-        "name": "凯撒旅业",
-        "reason": "旅游及景",
-        "concepts": [],
-        "amount": 78377268.0,
-        "turnover_rate": 1.58,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "000573",
         "name": "粤宏远Ａ",
         "reason": "房地产开",
@@ -61,6 +50,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 3
+      },
+      {
+        "code": "000796",
+        "name": "凯撒旅业",
+        "reason": "旅游及景",
+        "concepts": [],
+        "amount": 78377268.0,
+        "turnover_rate": 1.58,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
       },
       {
         "code": "002482",
