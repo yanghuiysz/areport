@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 14:48:25",
+  "generated_at": "2026-12-24 17:25:40",
   "latest_trade_date": "2026-12-24",
   "summary": [
     {
@@ -41,17 +41,6 @@
         "consecutive_boards": 2
       },
       {
-        "code": "000573",
-        "name": "粤宏远Ａ",
-        "reason": "房地产开",
-        "concepts": [],
-        "amount": 37262450.0,
-        "turnover_rate": 0.96,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 4
-      },
-      {
         "code": "002482",
         "name": "广田集团",
         "reason": "装修装饰",
@@ -61,6 +50,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 2
+      },
+      {
+        "code": "000573",
+        "name": "粤宏远Ａ",
+        "reason": "房地产开",
+        "concepts": [],
+        "amount": 37262450.0,
+        "turnover_rate": 0.96,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 4
       },
       {
         "code": "605118",
@@ -472,14 +472,14 @@
         "consecutive_boards": 2
       },
       {
-        "code": "605108",
-        "name": "同庆楼",
-        "reason": "酒店餐饮",
+        "code": "002584",
+        "name": "西陇科学",
+        "reason": "电子化学",
         "concepts": [],
-        "amount": 121733252.0,
-        "turnover_rate": 3.56,
-        "first_limit_up_time": "09:34:52",
-        "last_limit_up_time": "09:36:55",
+        "amount": 917769616.0,
+        "turnover_rate": 23.17,
+        "first_limit_up_time": "09:34:57",
+        "last_limit_up_time": "13:51:57",
         "consecutive_boards": 1
       },
       {
