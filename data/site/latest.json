@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 07:52:11",
+  "generated_at": "2026-12-24 11:25:31",
   "latest_trade_date": "2026-12-24",
   "summary": [
     {
@@ -41,17 +41,6 @@
         "consecutive_boards": 2
       },
       {
-        "code": "002482",
-        "name": "广田集团",
-        "reason": "装修装饰",
-        "concepts": [],
-        "amount": 72313598.0,
-        "turnover_rate": 1.81,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "000573",
         "name": "粤宏远Ａ",
         "reason": "房地产开",
@@ -61,6 +50,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 4
+      },
+      {
+        "code": "002482",
+        "name": "广田集团",
+        "reason": "装修装饰",
+        "concepts": [],
+        "amount": 72313598.0,
+        "turnover_rate": 1.81,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
       },
       {
         "code": "605118",
@@ -384,17 +384,6 @@
     ],
     "2026-12-23": [
       {
-        "code": "002005",
-        "name": "德豪润达",
-        "reason": "小家电",
-        "concepts": [],
-        "amount": 34559331.0,
-        "turnover_rate": 0.9,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002969",
         "name": "嘉美包装",
         "reason": "包装印刷",
@@ -406,15 +395,26 @@
         "consecutive_boards": 1
       },
       {
-        "code": "000573",
-        "name": "粤宏远Ａ",
-        "reason": "房地产开",
+        "code": "000795",
+        "name": "英洛华",
+        "reason": "金属新材",
         "concepts": [],
-        "amount": 420042064.0,
-        "turnover_rate": 9.84,
-        "first_limit_up_time": "09:30:00",
-        "last_limit_up_time": "09:30:00",
-        "consecutive_boards": 5
+        "amount": 1589851520.0,
+        "turnover_rate": 14.23,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "14:07:06",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002005",
+        "name": "德豪润达",
+        "reason": "小家电",
+        "concepts": [],
+        "amount": 34559331.0,
+        "turnover_rate": 0.9,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 1
       },
       {
         "code": "002918",
@@ -426,6 +426,17 @@
         "first_limit_up_time": "09:30:00",
         "last_limit_up_time": "09:32:03",
         "consecutive_boards": 2
+      },
+      {
+        "code": "000573",
+        "name": "粤宏远Ａ",
+        "reason": "房地产开",
+        "concepts": [],
+        "amount": 420042064.0,
+        "turnover_rate": 9.84,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:30:00",
+        "consecutive_boards": 5
       },
       {
         "code": "603221",
@@ -459,17 +470,6 @@
         "first_limit_up_time": "09:34:03",
         "last_limit_up_time": "09:34:03",
         "consecutive_boards": 2
-      },
-      {
-        "code": "605108",
-        "name": "同庆楼",
-        "reason": "酒店餐饮",
-        "concepts": [],
-        "amount": 121733252.0,
-        "turnover_rate": 3.56,
-        "first_limit_up_time": "09:34:52",
-        "last_limit_up_time": "09:36:55",
-        "consecutive_boards": 1
       },
       {
         "code": "605108",
@@ -582,28 +582,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002086",
-        "name": "东方海洋",
-        "reason": "农产品加",
-        "concepts": [],
-        "amount": 3098477568.0,
-        "turnover_rate": 28.91,
-        "first_limit_up_time": "09:43:30",
-        "last_limit_up_time": "09:48:12",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002017",
-        "name": "长江材料",
-        "reason": "非金属材",
-        "concepts": [],
-        "amount": 2205018128.0,
-        "turnover_rate": 20.58,
-        "first_limit_up_time": "09:46:36",
-        "last_limit_up_time": "14:35:24",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002017",
         "name": "东信和平",
         "reason": "通信设备",
@@ -612,17 +590,6 @@
         "turnover_rate": 20.58,
         "first_limit_up_time": "09:46:36",
         "last_limit_up_time": "14:35:24",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603307",
-        "name": "扬州金泉",
-        "reason": "服装家纺",
-        "concepts": [],
-        "amount": 134365583.0,
-        "turnover_rate": 4.11,
-        "first_limit_up_time": "09:48:52",
-        "last_limit_up_time": "09:50:37",
         "consecutive_boards": 1
       },
       {
@@ -670,47 +637,58 @@
         "consecutive_boards": 1
       },
       {
-        "code": "003012",
-        "name": "东鹏控股",
-        "reason": "家居用品",
+        "code": "603696",
+        "name": "安记食品",
+        "reason": "调味发酵",
         "concepts": [],
-        "amount": 176275815.0,
-        "turnover_rate": 3.39,
-        "first_limit_up_time": "13:06:24",
-        "last_limit_up_time": "14:09:21",
+        "amount": 623186464.0,
+        "turnover_rate": 18.61,
+        "first_limit_up_time": "10:32:07",
+        "last_limit_up_time": "10:32:07",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "603122",
+        "name": "合富中国",
+        "reason": "医药商业",
+        "concepts": [],
+        "amount": 530770080.0,
+        "turnover_rate": 12.79,
+        "first_limit_up_time": "11:01:21",
+        "last_limit_up_time": "13:16:36",
         "consecutive_boards": 1
       },
       {
-        "code": "003012",
-        "name": "东鹏控股",
-        "reason": "家居用品",
-        "concepts": [],
-        "amount": 176275815.0,
-        "turnover_rate": 3.39,
-        "first_limit_up_time": "13:06:24",
-        "last_limit_up_time": "14:09:21",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "003012",
-        "name": "东鹏控股",
-        "reason": "家居用品",
-        "concepts": [],
-        "amount": 176275815.0,
-        "turnover_rate": 3.39,
-        "first_limit_up_time": "13:06:24",
-        "last_limit_up_time": "14:09:21",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603335",
-        "name": "迪生力",
+        "code": "001278",
+        "name": "一彬科技",
         "reason": "汽车零部",
         "concepts": [],
-        "amount": 223923986.0,
-        "turnover_rate": 9.14,
-        "first_limit_up_time": "14:07:33",
-        "last_limit_up_time": "14:07:33",
+        "amount": 70264801.0,
+        "turnover_rate": 5.72,
+        "first_limit_up_time": "13:00:03",
+        "last_limit_up_time": "13:00:03",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "003012",
+        "name": "东鹏控股",
+        "reason": "家居用品",
+        "concepts": [],
+        "amount": 176275815.0,
+        "turnover_rate": 3.39,
+        "first_limit_up_time": "13:06:24",
+        "last_limit_up_time": "14:09:21",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "reason": "小家电",
+        "concepts": [],
+        "amount": 5032032256.0,
+        "turnover_rate": 18.64,
+        "first_limit_up_time": "13:22:57",
+        "last_limit_up_time": "14:31:21",
         "consecutive_boards": 1
       },
       {
@@ -733,6 +711,28 @@
         "turnover_rate": 3.73,
         "first_limit_up_time": "14:30:36",
         "last_limit_up_time": "14:30:36",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002696",
+        "name": "百洋股份",
+        "reason": "饲料",
+        "concepts": [],
+        "amount": 941666912.0,
+        "turnover_rate": 35.75,
+        "first_limit_up_time": "14:30:57",
+        "last_limit_up_time": "14:49:27",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "300056",
+        "name": "中创环保",
+        "reason": "环保设备",
+        "concepts": [],
+        "amount": 853438672.0,
+        "turnover_rate": 20.0,
+        "first_limit_up_time": "14:40:51",
+        "last_limit_up_time": "14:49:21",
         "consecutive_boards": 1
       }
     ],
