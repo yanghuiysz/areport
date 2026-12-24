@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 11:25:31",
+  "generated_at": "2026-12-24 14:48:25",
   "latest_trade_date": "2026-12-24",
   "summary": [
     {
@@ -384,17 +384,6 @@
     ],
     "2026-12-23": [
       {
-        "code": "002969",
-        "name": "嘉美包装",
-        "reason": "包装印刷",
-        "concepts": [],
-        "amount": 130243371.0,
-        "turnover_rate": 1.25,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 1
-      },
-      {
         "code": "000795",
         "name": "英洛华",
         "reason": "金属新材",
@@ -417,15 +406,15 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002918",
-        "name": "蒙娜丽莎",
-        "reason": "家居用品",
+        "code": "002969",
+        "name": "嘉美包装",
+        "reason": "包装印刷",
         "concepts": [],
-        "amount": 281000112.0,
-        "turnover_rate": 13.09,
-        "first_limit_up_time": "09:30:00",
-        "last_limit_up_time": "09:32:03",
-        "consecutive_boards": 2
+        "amount": 130243371.0,
+        "turnover_rate": 1.25,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 1
       },
       {
         "code": "000573",
@@ -437,6 +426,17 @@
         "first_limit_up_time": "09:30:00",
         "last_limit_up_time": "09:30:00",
         "consecutive_boards": 5
+      },
+      {
+        "code": "002918",
+        "name": "蒙娜丽莎",
+        "reason": "家居用品",
+        "concepts": [],
+        "amount": 281000112.0,
+        "turnover_rate": 13.09,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:32:03",
+        "consecutive_boards": 2
       },
       {
         "code": "603221",
