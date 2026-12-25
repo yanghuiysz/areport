@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 11:29:33",
+  "generated_at": "2026-12-25 14:41:38",
   "latest_trade_date": "2026-12-25",
   "summary": [
     {
@@ -461,6 +461,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "600293",
+        "name": "三峡新材",
+        "reason": "乘用车",
+        "concepts": [],
+        "amount": 267218422.0,
+        "turnover_rate": 0.87,
+        "first_limit_up_time": "09:30:12",
+        "last_limit_up_time": "14:35:30",
+        "consecutive_boards": 1
+      },
+      {
         "code": "603284",
         "name": "林平发展",
         "reason": "造纸",
@@ -472,11 +483,11 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002101",
-        "name": "广东鸿图",
-        "reason": "汽车零部",
+        "code": "603284",
+        "name": "林平发展",
+        "reason": "造纸",
         "concepts": [],
-        "amount": 369669040.0,
+        "amount": 130122953.0,
         "turnover_rate": 5.82,
         "first_limit_up_time": "09:31:03",
         "last_limit_up_time": "09:31:45",
@@ -484,6 +495,17 @@
       },
       {
         "code": "603106",
+        "name": "恒银科技",
+        "reason": "计算机设",
+        "concepts": [],
+        "amount": 401931264.0,
+        "turnover_rate": 10.72,
+        "first_limit_up_time": "09:31:14",
+        "last_limit_up_time": "14:24:50",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "001326",
         "name": "恒银科技",
         "reason": "计算机设",
         "concepts": [],
@@ -536,17 +558,6 @@
         "first_limit_up_time": "09:33:51",
         "last_limit_up_time": "09:33:51",
         "consecutive_boards": 1
-      },
-      {
-        "code": "603122",
-        "name": "合富中国",
-        "reason": "医药商业",
-        "concepts": [],
-        "amount": 364841680.0,
-        "turnover_rate": 7.79,
-        "first_limit_up_time": "09:34:20",
-        "last_limit_up_time": "09:34:20",
-        "consecutive_boards": 2
       },
       {
         "code": "000837",
@@ -703,15 +714,15 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002017",
-        "name": "东信和平",
-        "reason": "通信设备",
+        "code": "603337",
+        "name": "杰克科技",
+        "reason": "专用设备",
         "concepts": [],
-        "amount": 2189919840.0,
-        "turnover_rate": 18.66,
-        "first_limit_up_time": "09:58:36",
-        "last_limit_up_time": "10:50:03",
-        "consecutive_boards": 2
+        "amount": 456396208.0,
+        "turnover_rate": 2.14,
+        "first_limit_up_time": "09:56:15",
+        "last_limit_up_time": "13:21:21",
+        "consecutive_boards": 1
       },
       {
         "code": "002164",
@@ -1031,17 +1042,6 @@
         "first_limit_up_time": "13:43:02",
         "last_limit_up_time": "13:43:02",
         "consecutive_boards": 1
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "reason": "农产品加",
-        "concepts": [],
-        "amount": 5043086336.0,
-        "turnover_rate": 43.01,
-        "first_limit_up_time": "14:02:00",
-        "last_limit_up_time": "14:46:27",
-        "consecutive_boards": 2
       },
       {
         "code": "600571",
