@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:04:44",
+  "generated_at": "2026-12-25 11:29:33",
   "latest_trade_date": "2026-12-25",
   "summary": [
     {
@@ -41,17 +41,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002969",
-        "name": "嘉美包装",
-        "reason": "包装印刷",
-        "concepts": [],
-        "amount": 130243371.0,
-        "turnover_rate": 1.25,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 1
-      },
-      {
         "code": "000795",
         "name": "英洛华",
         "reason": "金属新材",
@@ -61,6 +50,17 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "14:07:06",
         "consecutive_boards": 2
+      },
+      {
+        "code": "002969",
+        "name": "嘉美包装",
+        "reason": "包装印刷",
+        "concepts": [],
+        "amount": 130243371.0,
+        "turnover_rate": 1.25,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 1
       },
       {
         "code": "000573",
