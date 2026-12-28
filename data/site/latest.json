@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 17:40:57",
+  "generated_at": "2026-12-28 20:59:43",
   "latest_trade_date": "2026-12-28",
   "summary": [
     {
@@ -30,12 +30,23 @@
   "limit_up_details_by_date": {
     "2026-12-24": [
       {
-        "code": "002969",
-        "name": "嘉美包装",
-        "reason": "包装印刷",
+        "code": "002005",
+        "name": "德豪润达",
+        "reason": "小家电",
         "concepts": [],
-        "amount": 158140526.0,
-        "turnover_rate": 1.38,
+        "amount": 244661765.0,
+        "turnover_rate": 5.9,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:53:45",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "603221",
+        "name": "爱丽家居",
+        "reason": "家居用品",
+        "concepts": [],
+        "amount": 82656280.0,
+        "turnover_rate": 2.0,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 2
@@ -52,25 +63,14 @@
         "consecutive_boards": 2
       },
       {
-        "code": "603221",
-        "name": "爱丽家居",
-        "reason": "家居用品",
+        "code": "002969",
+        "name": "嘉美包装",
+        "reason": "包装印刷",
         "concepts": [],
-        "amount": 82656280.0,
-        "turnover_rate": 2.0,
+        "amount": 158140526.0,
+        "turnover_rate": 1.38,
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
-        "code": "002005",
-        "name": "德豪润达",
-        "reason": "小家电",
-        "concepts": [],
-        "amount": 244661765.0,
-        "turnover_rate": 5.9,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:53:45",
         "consecutive_boards": 2
       },
       {
@@ -151,17 +151,6 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603348",
-        "name": "文灿股份",
-        "reason": "汽车零部",
-        "concepts": [],
-        "amount": 56376592.0,
-        "turnover_rate": 1.21,
-        "first_limit_up_time": "09:33:33",
-        "last_limit_up_time": "09:33:33",
-        "consecutive_boards": 1
-      },
-      {
         "code": "002903",
         "name": "宇环数控",
         "reason": "通用设备",
@@ -173,14 +162,14 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002292",
-        "name": "奥飞娱乐",
-        "reason": "文娱用品",
+        "code": "603348",
+        "name": "文灿股份",
+        "reason": "汽车零部",
         "concepts": [],
-        "amount": 431623312.0,
-        "turnover_rate": 5.08,
-        "first_limit_up_time": "09:33:51",
-        "last_limit_up_time": "09:33:51",
+        "amount": 56376592.0,
+        "turnover_rate": 1.21,
+        "first_limit_up_time": "09:33:33",
+        "last_limit_up_time": "09:33:33",
         "consecutive_boards": 1
       },
       {
@@ -206,6 +195,17 @@
         "consecutive_boards": 1
       },
       {
+        "code": "000837",
+        "name": "秦川机床",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 497977776.0,
+        "turnover_rate": 4.04,
+        "first_limit_up_time": "09:34:21",
+        "last_limit_up_time": "09:34:21",
+        "consecutive_boards": 1
+      },
+      {
         "code": "002347",
         "name": "泰尔股份",
         "reason": "通用设备",
@@ -214,17 +214,6 @@
         "turnover_rate": 3.66,
         "first_limit_up_time": "09:34:27",
         "last_limit_up_time": "09:34:27",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "603926",
-        "name": "铁流股份",
-        "reason": "汽车零部",
-        "concepts": [],
-        "amount": 412338880.0,
-        "turnover_rate": 5.87,
-        "first_limit_up_time": "09:36:14",
-        "last_limit_up_time": "09:36:14",
         "consecutive_boards": 1
       },
       {
@@ -286,6 +275,17 @@
         "code": "001339",
         "name": "智微智能",
         "reason": "计算机设",
+        "concepts": [],
+        "amount": 513056160.0,
+        "turnover_rate": 5.34,
+        "first_limit_up_time": "09:44:06",
+        "last_limit_up_time": "09:44:06",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "000026",
+        "name": "飞亚达",
+        "reason": "饰品",
         "concepts": [],
         "amount": 513056160.0,
         "turnover_rate": 5.34,
