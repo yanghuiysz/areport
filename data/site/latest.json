@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 13:00:03",
+  "generated_at": "2026-12-28 17:40:57",
   "latest_trade_date": "2026-12-28",
   "summary": [
     {
@@ -30,14 +30,14 @@
   "limit_up_details_by_date": {
     "2026-12-24": [
       {
-        "code": "002005",
-        "name": "德豪润达",
-        "reason": "小家电",
+        "code": "002969",
+        "name": "嘉美包装",
+        "reason": "包装印刷",
         "concepts": [],
-        "amount": 244661765.0,
-        "turnover_rate": 5.9,
+        "amount": 158140526.0,
+        "turnover_rate": 1.38,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:53:45",
+        "last_limit_up_time": "09:25:00",
         "consecutive_boards": 2
       },
       {
@@ -52,28 +52,6 @@
         "consecutive_boards": 2
       },
       {
-        "code": "002212",
-        "name": "天融信",
-        "reason": "软件开发",
-        "concepts": [],
-        "amount": 393507696.0,
-        "turnover_rate": 4.38,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002969",
-        "name": "嘉美包装",
-        "reason": "包装印刷",
-        "concepts": [],
-        "amount": 158140526.0,
-        "turnover_rate": 1.38,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
-      },
-      {
         "code": "603221",
         "name": "爱丽家居",
         "reason": "家居用品",
@@ -83,6 +61,28 @@
         "first_limit_up_time": "09:25:00",
         "last_limit_up_time": "09:25:00",
         "consecutive_boards": 2
+      },
+      {
+        "code": "002005",
+        "name": "德豪润达",
+        "reason": "小家电",
+        "concepts": [],
+        "amount": 244661765.0,
+        "turnover_rate": 5.9,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:53:45",
+        "consecutive_boards": 2
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 393507696.0,
+        "turnover_rate": 4.38,
+        "first_limit_up_time": "09:25:00",
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 1
       },
       {
         "code": "601777",
@@ -151,23 +151,23 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002903",
-        "name": "宇环数控",
-        "reason": "通用设备",
-        "concepts": [],
-        "amount": 242717529.0,
-        "turnover_rate": 10.73,
-        "first_limit_up_time": "09:33:33",
-        "last_limit_up_time": "09:33:33",
-        "consecutive_boards": 1
-      },
-      {
         "code": "603348",
         "name": "文灿股份",
         "reason": "汽车零部",
         "concepts": [],
         "amount": 56376592.0,
         "turnover_rate": 1.21,
+        "first_limit_up_time": "09:33:33",
+        "last_limit_up_time": "09:33:33",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002903",
+        "name": "宇环数控",
+        "reason": "通用设备",
+        "concepts": [],
+        "amount": 242717529.0,
+        "turnover_rate": 10.73,
         "first_limit_up_time": "09:33:33",
         "last_limit_up_time": "09:33:33",
         "consecutive_boards": 1
@@ -714,15 +714,15 @@
     ],
     "2026-12-25": [
       {
-        "code": "002889",
-        "name": "东方嘉盛",
-        "reason": "物流",
+        "code": "002101",
+        "name": "广东鸿图",
+        "reason": "汽车零部",
         "concepts": [],
-        "amount": 756785920.0,
-        "turnover_rate": 16.53,
+        "amount": 155753814.0,
+        "turnover_rate": 2.21,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:37:42",
-        "consecutive_boards": 1
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 4
       },
       {
         "code": "002104",
@@ -736,15 +736,15 @@
         "consecutive_boards": 3
       },
       {
-        "code": "002101",
-        "name": "广东鸿图",
-        "reason": "汽车零部",
+        "code": "002889",
+        "name": "东方嘉盛",
+        "reason": "物流",
         "concepts": [],
-        "amount": 155753814.0,
-        "turnover_rate": 2.21,
+        "amount": 756785920.0,
+        "turnover_rate": 16.53,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 4
+        "last_limit_up_time": "09:37:42",
+        "consecutive_boards": 1
       },
       {
         "code": "000985",
