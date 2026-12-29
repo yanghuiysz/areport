@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 08:50:12",
+  "generated_at": "2026-12-29 12:22:37",
   "latest_trade_date": "2026-12-29",
   "summary": [
     {
@@ -63,15 +63,15 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002889",
-        "name": "东方嘉盛",
-        "reason": "物流",
+        "code": "000985",
+        "name": "大庆华科",
+        "reason": "炼化及贸",
         "concepts": [],
-        "amount": 756785920.0,
-        "turnover_rate": 16.53,
-        "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:37:42",
-        "consecutive_boards": 1
+        "amount": 261778478.0,
+        "turnover_rate": 10.9,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:30:48",
+        "consecutive_boards": 2
       },
       {
         "code": "600868",
@@ -151,9 +151,9 @@
         "consecutive_boards": 1
       },
       {
-        "code": "603221",
+        "code": "600152",
         "name": "爱丽家居",
-        "reason": "家居用品",
+        "reason": "电池",
         "concepts": [],
         "amount": 507796016.0,
         "turnover_rate": 11.55,
@@ -181,6 +181,17 @@
         "turnover_rate": 19.58,
         "first_limit_up_time": "09:46:39",
         "last_limit_up_time": "10:16:06",
+        "consecutive_boards": 1
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "reason": "软件开发",
+        "concepts": [],
+        "amount": 2304310256.0,
+        "turnover_rate": 18.48,
+        "first_limit_up_time": "09:51:27",
+        "last_limit_up_time": "13:51:39",
         "consecutive_boards": 1
       },
       {
@@ -225,17 +236,6 @@
         "turnover_rate": 6.4,
         "first_limit_up_time": "10:34:06",
         "last_limit_up_time": "13:08:00",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002645",
-        "name": "华宏科技",
-        "reason": "环境治理",
-        "concepts": [],
-        "amount": 836751328.0,
-        "turnover_rate": 9.32,
-        "first_limit_up_time": "10:46:15",
-        "last_limit_up_time": "13:00:15",
         "consecutive_boards": 1
       },
       {
