@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 08:34:41",
+  "generated_at": "2026-12-31 12:11:48",
   "latest_trade_date": "2026-12-31",
   "summary": [
     {
@@ -703,15 +703,15 @@
         "consecutive_boards": 2
       },
       {
-        "code": "002482",
-        "name": "广田集团",
-        "reason": "装修装饰",
+        "code": "002912",
+        "name": "中新赛克",
+        "reason": "计算机设",
         "concepts": [],
-        "amount": 247599720.0,
-        "turnover_rate": 5.21,
+        "amount": 59266116.0,
+        "turnover_rate": 1.28,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "13:34:33",
-        "consecutive_boards": 1
+        "last_limit_up_time": "09:25:00",
+        "consecutive_boards": 2
       },
       {
         "code": "002543",
@@ -725,19 +725,19 @@
         "consecutive_boards": 1
       },
       {
-        "code": "002912",
-        "name": "中新赛克",
-        "reason": "计算机设",
+        "code": "002482",
+        "name": "广田集团",
+        "reason": "装修装饰",
         "concepts": [],
-        "amount": 59266116.0,
-        "turnover_rate": 1.28,
+        "amount": 247599720.0,
+        "turnover_rate": 5.21,
         "first_limit_up_time": "09:25:00",
-        "last_limit_up_time": "09:25:00",
-        "consecutive_boards": 2
+        "last_limit_up_time": "13:34:33",
+        "consecutive_boards": 1
       },
       {
-        "code": "000590",
-        "name": "古汉医药",
+        "code": "600665",
+        "name": "天地源",
         "reason": "房地产开",
         "concepts": [],
         "amount": 20053621.0,
@@ -747,15 +747,15 @@
         "consecutive_boards": 3
       },
       {
-        "code": "600881",
-        "name": "亚泰集团",
-        "reason": "综合Ⅱ",
+        "code": "000590",
+        "name": "古汉医药",
+        "reason": "中药Ⅱ",
         "concepts": [],
-        "amount": 32082043.0,
-        "turnover_rate": 0.76,
-        "first_limit_up_time": "09:30:02",
-        "last_limit_up_time": "09:30:02",
-        "consecutive_boards": 1
+        "amount": 132813012.0,
+        "turnover_rate": 6.88,
+        "first_limit_up_time": "09:30:00",
+        "last_limit_up_time": "09:30:00",
+        "consecutive_boards": 2
       },
       {
         "code": "600881",
@@ -766,17 +766,6 @@
         "turnover_rate": 0.76,
         "first_limit_up_time": "09:30:02",
         "last_limit_up_time": "09:30:02",
-        "consecutive_boards": 1
-      },
-      {
-        "code": "002474",
-        "name": "榕基软件",
-        "reason": "IT服务Ⅱ",
-        "concepts": [],
-        "amount": 1022537504.0,
-        "turnover_rate": 25.15,
-        "first_limit_up_time": "09:30:06",
-        "last_limit_up_time": "13:00:21",
         "consecutive_boards": 1
       },
       {
@@ -789,6 +778,17 @@
         "first_limit_up_time": "09:30:06",
         "last_limit_up_time": "09:30:33",
         "consecutive_boards": 2
+      },
+      {
+        "code": "002474",
+        "name": "榕基软件",
+        "reason": "IT服务Ⅱ",
+        "concepts": [],
+        "amount": 1022537504.0,
+        "turnover_rate": 25.15,
+        "first_limit_up_time": "09:30:06",
+        "last_limit_up_time": "13:00:21",
+        "consecutive_boards": 1
       },
       {
         "code": "003029",
